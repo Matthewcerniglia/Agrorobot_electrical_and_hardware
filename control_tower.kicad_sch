@@ -251,149 +251,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+48V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+48V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+48V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+48V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+48V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(rectangle
-		(start 91.44 179.07)
-		(end 93.98 204.47)
+		(start 87.63 185.42)
+		(end 90.17 198.12)
 		(stroke
 			(width 0)
 			(type default)
@@ -401,11 +262,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "040f32a7-af1e-46b9-9e05-39346da47ba6")
+		(uuid "052d8a5a-67da-435c-abdb-af19f2160eb3")
 	)
 	(rectangle
-		(start 71.12 118.11)
-		(end 73.66 130.81)
+		(start 114.3 118.11)
+		(end 116.84 130.81)
 		(stroke
 			(width 0)
 			(type default)
@@ -416,8 +277,8 @@
 		(uuid "079a221f-ae59-4490-8836-0ce96527555b")
 	)
 	(rectangle
-		(start 60.96 118.11)
-		(end 63.5 130.81)
+		(start 99.06 118.11)
+		(end 101.6 130.81)
 		(stroke
 			(width 0)
 			(type default)
@@ -428,8 +289,8 @@
 		(uuid "0c1e3f23-3a7d-4a85-9e40-bba225c64790")
 	)
 	(rectangle
-		(start 68.58 118.11)
-		(end 71.12 130.81)
+		(start 106.68 118.11)
+		(end 109.22 130.81)
 		(stroke
 			(width 0)
 			(type default)
@@ -438,6 +299,18 @@
 			(type none)
 		)
 		(uuid "0f1cf98d-559d-4c12-ba8e-668004e8b77d")
+	)
+	(rectangle
+		(start 90.17 185.42)
+		(end 92.71 198.12)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "10d7ba0f-acc9-483d-bf40-97ae4c261e68")
 	)
 	(rectangle
 		(start 91.44 49.53)
@@ -452,8 +325,8 @@
 		(uuid "1809a4ce-5290-468f-8827-452306cc05c3")
 	)
 	(rectangle
-		(start 81.28 111.76)
-		(end 83.82 137.16)
+		(start 77.47 111.76)
+		(end 80.01 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -476,8 +349,8 @@
 		(uuid "2eaa7b5f-f60a-4183-8a02-777e3e6e646d")
 	)
 	(rectangle
-		(start 101.6 111.76)
-		(end 104.14 137.16)
+		(start 58.42 111.76)
+		(end 60.96 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -488,8 +361,20 @@
 		(uuid "33b2a959-7607-41a9-a3e3-9218e0827155")
 	)
 	(rectangle
-		(start 96.52 111.76)
-		(end 99.06 137.16)
+		(start 90.17 177.8)
+		(end 92.71 205.74)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "35bd783e-5562-48c5-9668-6f3935dfa469")
+	)
+	(rectangle
+		(start 53.34 111.76)
+		(end 55.88 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -500,8 +385,8 @@
 		(uuid "36b6fb20-dc6e-46ca-877f-3533187b7dda")
 	)
 	(rectangle
-		(start 133.35 116.84)
-		(end 146.05 130.81)
+		(start 157.48 134.62)
+		(end 144.78 120.65)
 		(stroke
 			(width 0)
 			(type default)
@@ -512,8 +397,8 @@
 		(uuid "3824233b-4a35-445b-be92-ca5194ec2741")
 	)
 	(rectangle
-		(start 71.12 110.49)
-		(end 73.66 138.43)
+		(start 114.3 110.49)
+		(end 116.84 138.43)
 		(stroke
 			(width 0)
 			(type default)
@@ -536,8 +421,8 @@
 		(uuid "43fd9af5-51d9-413b-8dfb-c95a5efbc501")
 	)
 	(rectangle
-		(start 88.9 111.76)
-		(end 91.44 137.16)
+		(start 85.09 111.76)
+		(end 87.63 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -548,8 +433,20 @@
 		(uuid "47a78085-f977-4ea3-8dd9-0bc062d2f530")
 	)
 	(rectangle
-		(start 66.04 110.49)
-		(end 68.58 138.43)
+		(start 87.63 180.34)
+		(end 92.71 182.88)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "47eb0585-e90b-42f1-b3e6-3514f5217995")
+	)
+	(rectangle
+		(start 104.14 110.49)
+		(end 106.68 138.43)
 		(stroke
 			(width 0)
 			(type default)
@@ -560,8 +457,8 @@
 		(uuid "593747cc-0a01-4eb6-8ad0-eda49a14ec5a")
 	)
 	(rectangle
-		(start 63.5 118.11)
-		(end 66.04 130.81)
+		(start 101.6 118.11)
+		(end 104.14 130.81)
 		(stroke
 			(width 0)
 			(type default)
@@ -572,8 +469,8 @@
 		(uuid "5a2878fa-7d13-4b5b-88c7-1f3380872fee")
 	)
 	(rectangle
-		(start 88.9 179.07)
-		(end 91.44 204.47)
+		(start 114.3 113.03)
+		(end 119.38 115.57)
 		(stroke
 			(width 0)
 			(type default)
@@ -581,11 +478,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "5b707631-53e8-4488-829a-7a3bf3ac1f02")
+		(uuid "5b1acf3d-82e2-4e60-b2bd-5fb127db451a")
 	)
 	(rectangle
-		(start 66.04 118.11)
-		(end 68.58 130.81)
+		(start 104.14 118.11)
+		(end 106.68 130.81)
 		(stroke
 			(width 0)
 			(type default)
@@ -596,8 +493,8 @@
 		(uuid "6453b3d3-978f-4c08-9bb8-c5f1394c31d4")
 	)
 	(rectangle
-		(start 93.98 111.76)
-		(end 96.52 137.16)
+		(start 50.8 111.76)
+		(end 53.34 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -608,8 +505,8 @@
 		(uuid "651e5317-1122-4bf8-8b03-1ad1c35f5d90")
 	)
 	(rectangle
-		(start 86.36 179.07)
-		(end 88.9 204.47)
+		(start 114.3 133.35)
+		(end 119.38 135.89)
 		(stroke
 			(width 0)
 			(type default)
@@ -617,7 +514,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "6bb57c13-f502-4728-9a99-3f5f73a9384d")
+		(uuid "71dbbd2e-6b54-4684-83af-50900098cad9")
 	)
 	(rectangle
 		(start 99.06 49.53)
@@ -632,8 +529,8 @@
 		(uuid "76a27144-c693-4478-aaac-ecded44db40f")
 	)
 	(rectangle
-		(start 73.66 118.11)
-		(end 76.2 130.81)
+		(start 116.84 118.11)
+		(end 119.38 130.81)
 		(stroke
 			(width 0)
 			(type default)
@@ -644,8 +541,8 @@
 		(uuid "77070a6c-48da-4c0e-b5b8-73863063ae42")
 	)
 	(rectangle
-		(start 60.96 110.49)
-		(end 63.5 138.43)
+		(start 99.06 110.49)
+		(end 101.6 138.43)
 		(stroke
 			(width 0)
 			(type default)
@@ -668,8 +565,8 @@
 		(uuid "809c1ce7-59dd-4ba8-9703-97ec9c6d00be")
 	)
 	(rectangle
-		(start 76.2 111.76)
-		(end 78.74 137.16)
+		(start 72.39 111.76)
+		(end 74.93 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -692,8 +589,8 @@
 		(uuid "85330c4c-b4fa-4248-a543-c0dbd19d1d2c")
 	)
 	(rectangle
-		(start 63.5 110.49)
-		(end 66.04 138.43)
+		(start 101.6 110.49)
+		(end 104.14 138.43)
 		(stroke
 			(width 0)
 			(type default)
@@ -704,8 +601,8 @@
 		(uuid "8be47a5a-bde3-479c-a516-b03c6362f1cf")
 	)
 	(rectangle
-		(start 58.42 110.49)
-		(end 60.96 138.43)
+		(start 96.52 110.49)
+		(end 99.06 138.43)
 		(stroke
 			(width 0)
 			(type default)
@@ -716,8 +613,20 @@
 		(uuid "8cfde427-459a-4961-994c-ee9eb8d42bc6")
 	)
 	(rectangle
-		(start 86.36 111.76)
-		(end 88.9 137.16)
+		(start 87.63 177.8)
+		(end 90.17 205.74)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "91cb8113-0402-40a1-ac4b-7232dd3186a4")
+	)
+	(rectangle
+		(start 82.55 111.76)
+		(end 85.09 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -726,6 +635,18 @@
 			(type none)
 		)
 		(uuid "99362778-9e26-45b9-ae7d-3eba4fba66d3")
+	)
+	(rectangle
+		(start 87.63 200.66)
+		(end 92.71 203.2)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9c04b6c5-1906-4aba-98ae-4808c7b8bfa5")
 	)
 	(rectangle
 		(start 106.68 43.18)
@@ -740,8 +661,8 @@
 		(uuid "a72daf79-27e9-46ce-a831-e1e6406aff69")
 	)
 	(rectangle
-		(start 83.82 111.76)
-		(end 86.36 137.16)
+		(start 80.01 111.76)
+		(end 82.55 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -764,8 +685,20 @@
 		(uuid "b3f8e844-8b8b-428e-85a5-0c23d1e84ede")
 	)
 	(rectangle
-		(start 68.58 110.49)
-		(end 71.12 138.43)
+		(start 93.98 113.03)
+		(end 109.22 115.57)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b900b3d4-1562-40ef-84e4-60789e7230d3")
+	)
+	(rectangle
+		(start 106.68 110.49)
+		(end 109.22 138.43)
 		(stroke
 			(width 0)
 			(type default)
@@ -776,8 +709,8 @@
 		(uuid "b99c0ced-f0fe-43ff-a4a8-4e07c135281e")
 	)
 	(rectangle
-		(start 106.68 111.76)
-		(end 109.22 137.16)
+		(start 63.5 111.76)
+		(end 66.04 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -788,8 +721,8 @@
 		(uuid "b9c6f3b7-d613-4b16-b11e-12961ebe6d5e")
 	)
 	(rectangle
-		(start 99.06 111.76)
-		(end 101.6 137.16)
+		(start 55.88 111.76)
+		(end 58.42 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -800,8 +733,20 @@
 		(uuid "badbb007-906a-4a64-bb75-d943b0189a51")
 	)
 	(rectangle
-		(start 104.14 111.76)
-		(end 106.68 137.16)
+		(start 93.98 133.35)
+		(end 109.22 135.89)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bec0f593-0ae1-4ebd-8f46-ecf73d6a70ce")
+	)
+	(rectangle
+		(start 60.96 111.76)
+		(end 63.5 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -824,8 +769,8 @@
 		(uuid "c35ddf81-4b08-45b9-823d-d20b809fe6eb")
 	)
 	(rectangle
-		(start 73.66 110.49)
-		(end 76.2 138.43)
+		(start 116.84 110.49)
+		(end 119.38 138.43)
 		(stroke
 			(width 0)
 			(type default)
@@ -848,8 +793,8 @@
 		(uuid "d1fa22f7-43ff-48a1-bf9c-bd413ff511b0")
 	)
 	(rectangle
-		(start 55.88 110.49)
-		(end 58.42 138.43)
+		(start 93.98 110.49)
+		(end 96.52 138.43)
 		(stroke
 			(width 0)
 			(type default)
@@ -860,8 +805,8 @@
 		(uuid "dd3222f1-3c99-470c-972f-b2e052868de5")
 	)
 	(rectangle
-		(start 55.88 118.11)
-		(end 58.42 130.81)
+		(start 93.98 118.11)
+		(end 96.52 130.81)
 		(stroke
 			(width 0)
 			(type default)
@@ -872,8 +817,8 @@
 		(uuid "e42a7db1-50f7-4592-854f-0fc4e2ca5637")
 	)
 	(rectangle
-		(start 58.42 118.11)
-		(end 60.96 130.81)
+		(start 96.52 118.11)
+		(end 99.06 130.81)
 		(stroke
 			(width 0)
 			(type default)
@@ -884,8 +829,8 @@
 		(uuid "e71c9c25-ed3d-4c81-84f8-45b406c97f1b")
 	)
 	(rectangle
-		(start 119.38 116.84)
-		(end 132.08 130.81)
+		(start 139.7 134.62)
+		(end 127 120.65)
 		(stroke
 			(width 0)
 			(type default)
@@ -896,8 +841,8 @@
 		(uuid "f69fcdf9-4f2d-4448-9745-9b26bacb9227")
 	)
 	(rectangle
-		(start 91.44 111.76)
-		(end 93.98 137.16)
+		(start 48.26 111.76)
+		(end 50.8 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -908,8 +853,8 @@
 		(uuid "fa5f04e0-cccb-49fd-b088-edb1cae18f60")
 	)
 	(rectangle
-		(start 78.74 111.76)
-		(end 81.28 137.16)
+		(start 74.93 111.76)
+		(end 77.47 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -934,7 +879,7 @@
 	)
 	(text "SW80"
 		(exclude_from_sim no)
-		(at 125.476 124.206 0)
+		(at 133.604 127.254 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -955,7 +900,7 @@
 	)
 	(text "13x Phoenix Contact PT 2,5-QUATTRO - \nFeed-through terminal block"
 		(exclude_from_sim no)
-		(at 78.74 109.474 0)
+		(at 18.034 107.442 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -966,7 +911,7 @@
 	)
 	(text "SW80"
 		(exclude_from_sim no)
-		(at 139.446 124.46 0)
+		(at 151.384 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -976,7 +921,7 @@
 	)
 	(text "24V Logic + Safety Power Rail\n"
 		(exclude_from_sim no)
-		(at 68.326 175.26 0)
+		(at 33.274 181.102 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1017,7 +962,7 @@
 	)
 	(text "Middle Rail"
 		(exclude_from_sim no)
-		(at 68.58 104.648 0)
+		(at 28.702 121.92 0)
 		(effects
 			(font
 				(size 3.048 3.048)
@@ -1027,7 +972,7 @@
 	)
 	(text "Bottom Rail"
 		(exclude_from_sim no)
-		(at 65.024 167.64 0)
+		(at 33.782 176.022 0)
 		(effects
 			(font
 				(size 3.048 3.048)
@@ -1047,7 +992,7 @@
 	)
 	(text "2x 24V SW80 Contactor"
 		(exclude_from_sim no)
-		(at 130.556 113.538 0)
+		(at 144.78 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1087,7 +1032,7 @@
 	)
 	(text "8x Din Rail Slim Relay Module HF41F 12-ZS 24-ZS \nwith 41F-1Z-C2-1 Holder Socket (24V)  "
 		(exclude_from_sim no)
-		(at 55.626 143.256 0)
+		(at 121.412 101.854 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1108,7 +1053,7 @@
 	)
 	(text_box "Shunt Regulator"
 		(exclude_from_sim no)
-		(at 121.92 185.42 0)
+		(at 133.35 209.55 0)
 		(size 22.86 12.7)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1229,7 +1174,7 @@
 	(text_box "Meanwell RSP-2000-48 2000W 48V Power Supply"
 		(exclude_from_sim no)
 		(at 97.79 181.61 0)
-		(size 20.32 20.32)
+		(size 30.48 20.32)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -1387,64 +1332,99 @@
 		(uuid "ca50e9fc-f348-411f-bf87-9b08c4fbce33")
 	)
 	(junction
-		(at 36.83 29.21)
+		(at 64.77 176.53)
 		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a18b17f0-d29d-49ec-a20b-f705cbea4db1")
+		(color 255 5 22 1)
+		(uuid "26dd3312-05f2-4338-b027-d5e13d79e75e")
+	)
+	(junction
+		(at 57.15 176.53)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "3ed4c335-fbe9-44aa-a246-8813cb7e9a63")
+	)
+	(junction
+		(at 73.66 176.53)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "d05662d9-b1f2-4bd0-9508-16c595f25787")
 	)
 	(wire
 		(pts
-			(xy 40.64 90.17) (xy 40.64 25.4)
+			(xy 57.15 176.53) (xy 59.69 176.53)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "06ac3c5a-b2eb-4454-b8d7-5bfdf8e2539c")
+	)
+	(wire
+		(pts
+			(xy 73.66 176.53) (xy 71.12 176.53)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "0c528be2-2790-43bd-8f87-8f1e7e1f07ef")
+	)
+	(wire
+		(pts
+			(xy 71.12 176.53) (xy 71.12 179.07)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "0dd1d988-5a99-4126-a776-0acf272f82da")
+	)
+	(wire
+		(pts
+			(xy 57.15 176.53) (xy 57.15 179.07)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "0e8f4aee-9734-402a-b33e-7b852a01ff95")
+	)
+	(wire
+		(pts
+			(xy 49.53 120.65) (xy 64.77 120.65)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "17657f13-4318-4c81-879e-a9cd0cbbf001")
+	)
+	(wire
+		(pts
+			(xy 62.23 176.53) (xy 64.77 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 5 22 1)
+		)
+		(uuid "1cf61409-00e1-4e99-b51d-4c1a67c79bdc")
+	)
+	(wire
+		(pts
+			(xy 36.83 52.07) (xy 36.83 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 			(color 255 0 8 1)
 		)
-		(uuid "007f9d37-5c0f-4680-94cf-46f94329e9be")
-	)
-	(wire
-		(pts
-			(xy 146.05 195.58) (xy 146.05 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "0c461526-e1c9-4a59-9107-5353bfd5a5f1")
-	)
-	(wire
-		(pts
-			(xy 36.83 29.21) (xy 57.15 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10f195ab-1a29-4844-87b1-3dcaac599d74")
-	)
-	(wire
-		(pts
-			(xy 39.37 92.71) (xy 39.37 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 0 8 1)
-		)
-		(uuid "1d88e9fa-ad1c-49dc-bc98-a5a1c0bb3652")
-	)
-	(wire
-		(pts
-			(xy 26.67 29.21) (xy 36.83 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 0 8 1)
-		)
-		(uuid "2374d99d-4239-4db1-9961-78d2146304e7")
+		(uuid "209b8722-1749-403f-903b-a3266cd6a97e")
 	)
 	(wire
 		(pts
@@ -1468,6 +1448,49 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 190.5) (xy 130.81 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e3161ec-f61d-4aa9-981c-497e70a5985f")
+	)
+	(wire
+		(pts
+			(xy 38.1 50.8) (xy 38.1 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "2e8bf6b1-ad64-4142-bfe0-6bdb3cf68ca9")
+	)
+	(wire
+		(pts
+			(xy 62.23 176.53) (xy 62.23 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 5 22 1)
+		)
+		(uuid "2f2db17c-a5f6-413f-bf88-f120af0ecfd1")
+	)
+	(wire
+		(pts
+			(xy 40.64 48.26) (xy 40.64 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "3004690c-fc44-43dc-833b-25c64e82fa69")
+	)
+	(wire
+		(pts
 			(xy 34.29 35.56) (xy 58.42 35.56)
 		)
 		(stroke
@@ -1478,17 +1501,117 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 29.21) (xy 36.83 29.21)
+			(xy 81.28 90.17) (xy 81.28 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
+			(color 255 0 8 1)
 		)
-		(uuid "5c1a97fe-3395-48bc-b658-7124c38a1933")
+		(uuid "35151529-0cae-4631-9fab-7969334371dc")
 	)
 	(wire
 		(pts
-			(xy 26.67 25.4) (xy 40.64 25.4)
+			(xy 76.2 92.71) (xy 76.2 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "3d7cff4a-ebd1-4960-82fb-01cb46e4fa68")
+	)
+	(wire
+		(pts
+			(xy 36.83 92.71) (xy 76.2 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "40d6732c-50c2-431b-9e34-ea4ec8d29959")
+	)
+	(wire
+		(pts
+			(xy 64.77 156.21) (xy 73.66 156.21)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 5 22 1)
+		)
+		(uuid "4954dcfb-f548-4aed-9078-83492e2507ef")
+	)
+	(wire
+		(pts
+			(xy 73.66 179.07) (xy 73.66 176.53)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "51b275ec-500b-4f93-86cd-d6768b1d4023")
+	)
+	(wire
+		(pts
+			(xy 83.82 88.9) (xy 83.82 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "548920cd-099b-410c-82cd-7ff79df6985e")
+	)
+	(wire
+		(pts
+			(xy 52.07 173.99) (xy 52.07 135.89)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "55626665-4820-4617-af21-f1b929577189")
+	)
+	(wire
+		(pts
+			(xy 35.56 93.98) (xy 73.66 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "5b772881-08fb-4c96-9834-58e67b12ebaf")
+	)
+	(wire
+		(pts
+			(xy 40.64 88.9) (xy 83.82 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "60acdac4-f306-4ae2-95fb-f45f2f776a98")
+	)
+	(wire
+		(pts
+			(xy 39.37 90.17) (xy 81.28 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "61f7af51-3dbb-4b2d-b83d-aa56bdf26527")
+	)
+	(wire
+		(pts
+			(xy 26.67 49.53) (xy 39.37 49.53)
 		)
 		(stroke
 			(width 0)
@@ -1509,7 +1632,29 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 27.94) (xy 38.1 27.94)
+			(xy 49.53 135.89) (xy 49.53 176.53)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "778d25c1-e71f-420f-b955-fb3e35dd1d5a")
+	)
+	(wire
+		(pts
+			(xy 49.53 176.53) (xy 57.15 176.53)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "787b61b5-fd78-4c48-9fd4-ab878330d975")
+	)
+	(wire
+		(pts
+			(xy 26.67 52.07) (xy 36.83 52.07)
 		)
 		(stroke
 			(width 0)
@@ -1520,7 +1665,29 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 24.13) (xy 41.91 24.13)
+			(xy 38.1 91.44) (xy 78.74 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "7b347e61-a2f8-447b-8758-79da4f4b25a8")
+	)
+	(wire
+		(pts
+			(xy 78.74 91.44) (xy 78.74 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "7f523d66-a581-4156-bfe1-a4cf846624b1")
+	)
+	(wire
+		(pts
+			(xy 26.67 48.26) (xy 40.64 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1528,6 +1695,71 @@
 			(color 255 0 8 1)
 		)
 		(uuid "824bbeeb-2793-4396-b0a6-1a13866be74f")
+	)
+	(wire
+		(pts
+			(xy 73.66 173.99) (xy 52.07 173.99)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "8b3cd909-cf96-45e6-ba05-48435aa198dc")
+	)
+	(wire
+		(pts
+			(xy 73.66 176.53) (xy 73.66 173.99)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "8d9782b5-248d-45ab-a8dd-ff7185679d79")
+	)
+	(wire
+		(pts
+			(xy 39.37 49.53) (xy 39.37 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "9223b72b-7bde-4fa8-9393-4c584cb404e9")
+	)
+	(wire
+		(pts
+			(xy 35.56 53.34) (xy 35.56 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 8 1)
+		)
+		(uuid "a0bc4c1f-9786-48a4-9b13-003cca1f20a0")
+	)
+	(wire
+		(pts
+			(xy 130.81 190.5) (xy 130.81 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aba159ec-e324-44f1-b2e4-edc66062e6ed")
+	)
+	(wire
+		(pts
+			(xy 59.69 176.53) (xy 59.69 179.07)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "ae44dbed-fb11-4c2e-8ca8-4832094509d8")
 	)
 	(wire
 		(pts
@@ -1541,18 +1773,17 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 193.04) (xy 123.19 193.04)
+			(xy 154.94 135.89) (xy 172.72 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
-			(color 255 0 0 1)
 		)
-		(uuid "b7e37c91-cdb5-46f2-8ae1-b63cadd202e5")
+		(uuid "b4b3a874-3bd9-4dec-bc84-b3b556443991")
 	)
 	(wire
 		(pts
-			(xy 26.67 26.67) (xy 39.37 26.67)
+			(xy 26.67 50.8) (xy 38.1 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1563,47 +1794,98 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 107.95) (xy 38.1 27.94)
+			(xy 172.72 104.14) (xy 189.23 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b95574d1-33e7-47c6-9893-578cb896683c")
+	)
+	(wire
+		(pts
+			(xy 26.67 53.34) (xy 35.56 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 			(color 255 0 8 1)
 		)
-		(uuid "ce26ed6d-b4f8-407f-8c2e-54943eaeadb4")
+		(uuid "d323e66f-8e34-4ee0-90d8-89ca84c67753")
 	)
 	(wire
 		(pts
-			(xy 36.83 110.49) (xy 36.83 29.21)
+			(xy 34.29 29.21) (xy 57.15 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6cd6026-3f1a-441f-9555-101b12fe2e2e")
+	)
+	(wire
+		(pts
+			(xy 73.66 156.21) (xy 73.66 135.89)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 5 22 1)
+		)
+		(uuid "e914d74b-56a2-4955-a115-1d2ab92e0f33")
+	)
+	(wire
+		(pts
+			(xy 172.72 135.89) (xy 172.72 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f026a2ae-2c18-44df-af0b-a76d1a7047ab")
+	)
+	(wire
+		(pts
+			(xy 64.77 156.21) (xy 64.77 179.07)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 5 22 1)
+		)
+		(uuid "f2af36f5-84ad-447b-a500-20785120bab2")
+	)
+	(wire
+		(pts
+			(xy 137.16 135.89) (xy 148.59 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4006726-11bb-4807-9eae-bbbeeb30294c")
+	)
+	(wire
+		(pts
+			(xy 73.66 93.98) (xy 73.66 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 			(color 255 0 8 1)
 		)
-		(uuid "d7bbdda6-1162-4482-8d1c-3c2138d21f52")
+		(uuid "fa09fdbc-1897-48f9-9ad4-75fd2236b830")
 	)
 	(wire
 		(pts
-			(xy 123.19 193.04) (xy 123.19 195.58)
+			(xy 73.66 120.65) (xy 86.36 120.65)
 		)
 		(stroke
-			(width 0)
+			(width 0.508)
 			(type default)
-			(color 255 0 0 1)
+			(color 255 0 19 1)
 		)
-		(uuid "f48d8708-6fe5-4b7b-ac60-9eafa890f747")
-	)
-	(wire
-		(pts
-			(xy 41.91 87.63) (xy 41.91 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 0 8 1)
-		)
-		(uuid "fabe0004-cd9f-4799-90a4-ecea3a5abe24")
+		(uuid "fb833d21-a78c-4b79-9235-aee2c514080f")
 	)
 	(wire
 		(pts
@@ -1627,8 +1909,8 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 135.89 132.08 0)
-		(mirror y)
+		(at 154.94 119.38 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1638,7 +1920,7 @@
 		(dnp no)
 		(uuid "00a93aec-592b-4077-8428-ee7fcce40b6f")
 		(property "Reference" "A1"
-			(at 137.16 126.746 0)
+			(at 153.67 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1649,7 +1931,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 133.35 130.0479 0)
+			(at 157.48 121.4121 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1661,7 +1943,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 132.08 0)
+			(at 160.02 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1672,7 +1954,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 132.08 0)
+			(at 160.02 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1683,7 +1965,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 135.89 132.08 0)
+			(at 154.94 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2184,90 +2466,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 90.17 203.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "07b25a34-c849-465b-84a8-dae1fe12a768")
-		(property "Reference" "TP241"
-			(at 91.44 201.9299 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 91.44 203.1999 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.25 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 90.17 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e984db45-3092-45b7-81fa-6cdb50cc2b1d")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP241")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 121.92 132.08 0)
-		(mirror y)
+		(at 137.16 119.38 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2277,7 +2478,7 @@
 		(dnp no)
 		(uuid "09a5bf3c-e4e5-417e-b433-edca5ae4d74f")
 		(property "Reference" "A1"
-			(at 123.19 126.746 0)
+			(at 135.89 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2288,7 +2489,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 119.38 130.0479 0)
+			(at 139.7 121.4121 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2300,7 +2501,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 116.84 132.08 0)
+			(at 142.24 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2311,7 +2512,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 132.08 0)
+			(at 142.24 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2322,7 +2523,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 121.92 132.08 0)
+			(at 137.16 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2346,8 +2547,8 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 142.24 115.57 0)
-		(mirror x)
+		(at 148.59 135.89 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2357,7 +2558,7 @@
 		(dnp no)
 		(uuid "09b2d5b7-b009-48a7-804f-b746873ea360")
 		(property "Reference" "M8_T2"
-			(at 139.954 120.904 0)
+			(at 150.876 130.556 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2368,7 +2569,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 144.78 117.6021 0)
+			(at 146.05 133.8579 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2380,7 +2581,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 115.57 0)
+			(at 143.51 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2391,7 +2592,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 115.57 0)
+			(at 143.51 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2402,7 +2603,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 142.24 115.57 0)
+			(at 148.59 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2586,7 +2787,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 74.93 114.3 0)
+		(at 118.11 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2597,7 +2798,7 @@
 		(fields_autoplaced yes)
 		(uuid "0efb3be0-bf5a-4b28-92ad-3ce161b83f18")
 		(property "Reference" "TP293"
-			(at 76.2 113.0299 0)
+			(at 119.38 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2609,7 +2810,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 76.2 114.2999 0)
+			(at 119.38 114.2999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,7 +2822,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 114.3 0)
+			(at 123.19 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2632,7 +2833,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 114.3 0)
+			(at 123.19 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2643,7 +2844,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 74.93 114.3 0)
+			(at 118.11 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2826,7 +3027,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 67.31 111.76 0)
+		(at 105.41 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2837,7 +3038,7 @@
 		(fields_autoplaced yes)
 		(uuid "142dd4e2-72b7-42c0-a499-3392db3fde1c")
 		(property "Reference" "TP274"
-			(at 68.58 110.4899 0)
+			(at 106.68 110.4899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2849,7 +3050,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 68.58 111.7599 0)
+			(at 106.68 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2861,7 +3062,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 111.76 0)
+			(at 110.49 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2872,7 +3073,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 111.76 0)
+			(at 110.49 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2883,7 +3084,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 67.31 111.76 0)
+			(at 105.41 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2907,88 +3108,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 90.17 199.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "148241dc-ecbd-4810-a298-075eda066c03")
-		(property "Reference" "TP240"
-			(at 91.44 199.3899 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 91.44 200.6599 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.25 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 90.17 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b8122630-cd24-4993-92f9-abf825591d07")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP240")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 57.15 114.3 0)
+		(at 95.25 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2999,7 +3119,7 @@
 		(fields_autoplaced yes)
 		(uuid "148bb5be-e57e-4013-8451-ede11c1e1a7f")
 		(property "Reference" "TP250"
-			(at 58.42 113.0299 0)
+			(at 96.52 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3011,7 +3131,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 58.42 114.2999 0)
+			(at 96.52 114.2999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3023,7 +3143,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 114.3 0)
+			(at 100.33 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3034,7 +3154,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 114.3 0)
+			(at 100.33 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3045,7 +3165,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 57.15 114.3 0)
+			(at 95.25 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3069,7 +3189,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 82.55 113.03 0)
+		(at 78.74 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3080,7 +3200,7 @@
 		(fields_autoplaced yes)
 		(uuid "14e04200-3934-43c6-8d61-c0719bd6937f")
 		(property "Reference" "TP302"
-			(at 83.82 111.7599 0)
+			(at 80.01 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3092,7 +3212,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 83.82 113.0299 0)
+			(at 80.01 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3104,7 +3224,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 113.03 0)
+			(at 83.82 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3115,7 +3235,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 113.03 0)
+			(at 83.82 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3126,7 +3246,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 82.55 113.03 0)
+			(at 78.74 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3143,6 +3263,87 @@
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
 					(reference "TP302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 88.9 201.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "16aa18fb-3756-4436-b091-88478e931e59")
+		(property "Reference" "TP362"
+			(at 90.17 200.6599 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 90.17 201.9299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 88.9 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c312530d-da86-42f6-ba03-c96a897791b3")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP362")
 					(unit 1)
 				)
 			)
@@ -3312,7 +3513,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 59.69 132.08 0)
+		(at 97.79 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3323,7 +3524,7 @@
 		(fields_autoplaced yes)
 		(uuid "1b9d4013-62d9-4da8-a464-6d3dca807dee")
 		(property "Reference" "TP259"
-			(at 60.96 130.8099 0)
+			(at 99.06 130.8099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3335,7 +3536,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 60.96 132.0799 0)
+			(at 99.06 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3347,7 +3548,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 132.08 0)
+			(at 102.87 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3358,7 +3559,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 132.08 0)
+			(at 102.87 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3369,7 +3570,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 59.69 132.08 0)
+			(at 97.79 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3393,7 +3594,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 74.93 134.62 0)
+		(at 118.11 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3404,7 +3605,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c5e37c6-d7b9-4b26-824f-e98a0573972f")
 		(property "Reference" "TP296"
-			(at 76.2 133.3499 0)
+			(at 119.38 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3416,7 +3617,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 76.2 134.6199 0)
+			(at 119.38 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3428,7 +3629,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 134.62 0)
+			(at 123.19 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3439,7 +3640,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 134.62 0)
+			(at 123.19 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3450,7 +3651,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 74.93 134.62 0)
+			(at 118.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3474,7 +3675,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 77.47 113.03 0)
+		(at 73.66 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3485,7 +3686,7 @@
 		(fields_autoplaced yes)
 		(uuid "20ae9bc7-ffb7-4d25-8ff7-a704d43bf739")
 		(property "Reference" "TP246"
-			(at 78.74 111.7599 0)
+			(at 74.93 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3497,7 +3698,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 78.74 113.0299 0)
+			(at 74.93 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3509,7 +3710,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 113.03 0)
+			(at 78.74 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3520,7 +3721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 113.03 0)
+			(at 78.74 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3531,7 +3732,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 77.47 113.03 0)
+			(at 73.66 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3555,7 +3756,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 87.63 180.34 0)
+		(at 91.44 181.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3564,9 +3765,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "210f294a-c051-4b08-8f76-0600349dee74")
-		(property "Reference" "TP234"
-			(at 88.9 179.0699 0)
+		(uuid "22baf0f6-6a75-4ed7-bfc8-bfa05288a14e")
+		(property "Reference" "TP365"
+			(at 92.71 180.3399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3578,7 +3779,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 88.9 180.3399 0)
+			(at 92.71 181.6099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3590,7 +3791,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 180.34 0)
+			(at 96.52 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3601,7 +3802,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 180.34 0)
+			(at 96.52 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3612,7 +3813,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 87.63 180.34 0)
+			(at 91.44 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3623,12 +3824,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8d7f95ee-a3ea-437b-8f5c-1edc0afbd9cc")
+			(uuid "45caa190-21c1-4992-aa3b-250802544e96")
 		)
 		(instances
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP234")
+					(reference "TP365")
 					(unit 1)
 				)
 			)
@@ -3636,7 +3837,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 62.23 134.62 0)
+		(at 100.33 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3647,7 +3848,7 @@
 		(fields_autoplaced yes)
 		(uuid "239a7db3-2e6e-489c-acae-03fe63076105")
 		(property "Reference" "TP266"
-			(at 63.5 133.3499 0)
+			(at 101.6 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3659,7 +3860,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 63.5 134.6199 0)
+			(at 101.6 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3671,7 +3872,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 134.62 0)
+			(at 105.41 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3682,7 +3883,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 134.62 0)
+			(at 105.41 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3693,7 +3894,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 62.23 134.62 0)
+			(at 100.33 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3717,7 +3918,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 62.23 137.16 0)
+		(at 100.33 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3728,7 +3929,7 @@
 		(fields_autoplaced yes)
 		(uuid "23a8e32e-5c97-451e-8cec-05bb2c5a03e0")
 		(property "Reference" "TP267"
-			(at 63.5 135.8899 0)
+			(at 101.6 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3740,7 +3941,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 63.5 137.1599 0)
+			(at 101.6 137.1599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3752,7 +3953,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 137.16 0)
+			(at 105.41 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3763,7 +3964,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 137.16 0)
+			(at 105.41 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3774,7 +3975,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 62.23 137.16 0)
+			(at 100.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3798,7 +3999,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 57.15 134.62 0)
+		(at 95.25 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3809,7 +4010,7 @@
 		(fields_autoplaced yes)
 		(uuid "2499281a-5af9-4a8f-b145-ae397eca31c4")
 		(property "Reference" "TP252"
-			(at 58.42 133.3499 0)
+			(at 96.52 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3821,7 +4022,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 58.42 134.6199 0)
+			(at 96.52 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3833,7 +4034,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 134.62 0)
+			(at 100.33 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3844,7 +4045,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 134.62 0)
+			(at 100.33 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3855,7 +4056,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 57.15 134.62 0)
+			(at 95.25 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4038,7 +4239,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 62.23 116.84 0)
+		(at 100.33 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4049,7 +4250,7 @@
 		(fields_autoplaced yes)
 		(uuid "25c50598-3a25-45b2-802f-4455816b5e5a")
 		(property "Reference" "TP264"
-			(at 63.5 115.5699 0)
+			(at 101.6 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4061,7 +4262,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 63.5 116.8399 0)
+			(at 101.6 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4073,7 +4274,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 116.84 0)
+			(at 105.41 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4084,7 +4285,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 116.84 0)
+			(at 105.41 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4095,7 +4296,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 62.23 116.84 0)
+			(at 100.33 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4119,7 +4320,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 64.77 134.62 0)
+		(at 102.87 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4130,7 +4331,7 @@
 		(fields_autoplaced yes)
 		(uuid "25d13f0d-bc8c-45af-a5d5-6213b20e43e8")
 		(property "Reference" "TP272"
-			(at 66.04 133.3499 0)
+			(at 104.14 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4142,7 +4343,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 66.04 134.6199 0)
+			(at 104.14 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4154,7 +4355,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 134.62 0)
+			(at 107.95 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4165,7 +4366,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 134.62 0)
+			(at 107.95 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4176,7 +4377,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 64.77 134.62 0)
+			(at 102.87 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4359,7 +4560,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 69.85 116.84 0)
+		(at 107.95 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4370,7 +4571,7 @@
 		(fields_autoplaced yes)
 		(uuid "2e790d38-bddf-4bbb-96e7-06d07398edbd")
 		(property "Reference" "TP282"
-			(at 71.12 115.5699 0)
+			(at 109.22 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4382,7 +4583,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 71.12 116.8399 0)
+			(at 109.22 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4394,7 +4595,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 116.84 0)
+			(at 113.03 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4405,7 +4606,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 116.84 0)
+			(at 113.03 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4416,7 +4617,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 69.85 116.84 0)
+			(at 107.95 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4439,8 +4640,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 100.33 132.08 0)
+		(lib_id "Connector:TestPoint")
+		(at 153.67 219.71 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4448,10 +4650,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32956405-f6c6-4a8b-82df-bacbada2b5d4")
-		(property "Reference" "TP332"
-			(at 101.6 132.0799 0)
+		(uuid "3206e1e9-8dd7-4bdb-babd-65de0b6d24e9")
+		(property "Reference" "TP106"
+			(at 149.0979 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4462,8 +4663,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint_Small"
-			(at 101.6 133.3499 0)
+		(property "Value" "TestPoint"
+			(at 150.3679 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4475,7 +4676,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 132.08 0)
+			(at 153.67 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4486,7 +4687,88 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 132.08 0)
+			(at 153.67 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "GND"
+			(at 147.828 220.472 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "9cb67ef9-71d4-4fab-9e80-2cb2112bfd64")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 57.15 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "32956405-f6c6-4a8b-82df-bacbada2b5d4")
+		(property "Reference" "TP332"
+			(at 58.42 132.0799 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 58.42 133.3499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4497,7 +4779,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 100.33 132.08 0)
+			(at 57.15 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4521,7 +4803,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 80.01 132.08 0)
+		(at 76.2 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4532,7 +4814,7 @@
 		(fields_autoplaced yes)
 		(uuid "32d2de42-1f1b-4b0b-9023-a8a8c2468ab4")
 		(property "Reference" "TP300"
-			(at 81.28 132.0799 0)
+			(at 77.47 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4544,7 +4826,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 81.28 133.3499 0)
+			(at 77.47 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4556,7 +4838,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 132.08 0)
+			(at 81.28 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4567,7 +4849,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 132.08 0)
+			(at 81.28 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4578,7 +4860,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 80.01 132.08 0)
+			(at 76.2 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4844,7 +5126,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 97.79 135.89 0)
+		(at 54.61 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4855,7 +5137,7 @@
 		(fields_autoplaced yes)
 		(uuid "35ebf43e-014b-4771-b166-d40b63e54c21")
 		(property "Reference" "TP329"
-			(at 99.06 134.6199 0)
+			(at 55.88 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4867,7 +5149,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 99.06 135.8899 0)
+			(at 55.88 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4879,7 +5161,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 135.89 0)
+			(at 59.69 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4890,7 +5172,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 135.89 0)
+			(at 59.69 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4901,7 +5183,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 97.79 135.89 0)
+			(at 54.61 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5086,7 +5368,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 67.31 137.16 0)
+		(at 105.41 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5097,7 +5379,7 @@
 		(fields_autoplaced yes)
 		(uuid "397d8922-79da-4ffb-89b5-b4a554fb5bbf")
 		(property "Reference" "TP279"
-			(at 68.58 135.8899 0)
+			(at 106.68 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5109,7 +5391,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 68.58 137.1599 0)
+			(at 106.68 137.1599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5121,7 +5403,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 137.16 0)
+			(at 110.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5132,7 +5414,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 137.16 0)
+			(at 110.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5143,7 +5425,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 67.31 137.16 0)
+			(at 105.41 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5240,6 +5522,87 @@
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 91.44 204.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3af8527d-d5db-425b-95d8-0d9ed0e1eaf7")
+		(property "Reference" "TP369"
+			(at 92.71 203.1999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 92.71 204.4699 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 91.44 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "562a2193-f462-489a-a58a-e3cff6100cd6")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP369")
 					(unit 1)
 				)
 			)
@@ -5406,7 +5769,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 74.93 111.76 0)
+		(at 118.11 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5417,7 +5780,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e055125-9a81-4a9c-a6bd-ec082cb5e18e")
 		(property "Reference" "TP292"
-			(at 76.2 110.4899 0)
+			(at 119.38 110.4899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5429,7 +5792,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 76.2 111.7599 0)
+			(at 119.38 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5441,7 +5804,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 111.76 0)
+			(at 123.19 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5452,7 +5815,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 111.76 0)
+			(at 123.19 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5463,7 +5826,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 74.93 111.76 0)
+			(at 118.11 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5567,7 +5930,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 59.69 114.3 0)
+		(at 97.79 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5578,7 +5941,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e8f8bdb-3cf0-406c-b840-33cc27ca74f5")
 		(property "Reference" "TP257"
-			(at 60.96 113.0299 0)
+			(at 99.06 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5590,7 +5953,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 60.96 114.2999 0)
+			(at 99.06 114.2999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5602,7 +5965,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 114.3 0)
+			(at 102.87 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5613,7 +5976,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 114.3 0)
+			(at 102.87 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5624,7 +5987,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 59.69 114.3 0)
+			(at 97.79 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5727,7 +6090,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 72.39 114.3 0)
+		(at 115.57 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5738,7 +6101,7 @@
 		(fields_autoplaced yes)
 		(uuid "4032de93-ec7d-4000-ab4d-705357b6b0e1")
 		(property "Reference" "TP287"
-			(at 73.66 113.0299 0)
+			(at 116.84 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5750,7 +6113,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 73.66 114.2999 0)
+			(at 116.84 114.2999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5762,7 +6125,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 114.3 0)
+			(at 120.65 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5773,7 +6136,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 114.3 0)
+			(at 120.65 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5784,7 +6147,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 72.39 114.3 0)
+			(at 115.57 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5967,90 +6330,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 90.17 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "41b406ae-2cda-4e94-9c26-f8be794c4550")
-		(property "Reference" "TP239"
-			(at 91.44 182.8799 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 91.44 184.1499 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.25 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 90.17 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef3f429f-fe5e-42bc-89f0-37fa24777dc1")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP239")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 128.27 115.57 0)
-		(mirror x)
+		(at 130.81 135.89 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6060,7 +6342,7 @@
 		(dnp no)
 		(uuid "432835c6-fe7a-4a95-9c1a-33e6dc56e9f5")
 		(property "Reference" "M8_T2"
-			(at 125.984 120.904 0)
+			(at 133.096 130.556 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6071,7 +6353,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 130.81 117.6021 0)
+			(at 128.27 133.8579 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6083,7 +6365,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 115.57 0)
+			(at 125.73 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6094,7 +6376,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 115.57 0)
+			(at 125.73 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6105,7 +6387,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 128.27 115.57 0)
+			(at 130.81 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6129,7 +6411,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 105.41 113.03 0)
+		(at 62.23 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6140,7 +6422,7 @@
 		(fields_autoplaced yes)
 		(uuid "45c642f6-d112-43b2-bf35-077dff37f72f")
 		(property "Reference" "TP338"
-			(at 106.68 111.7599 0)
+			(at 63.5 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6152,7 +6434,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 106.68 113.0299 0)
+			(at 63.5 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6164,7 +6446,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 113.03 0)
+			(at 67.31 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6175,7 +6457,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 113.03 0)
+			(at 67.31 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6186,7 +6468,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 105.41 113.03 0)
+			(at 62.23 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6210,7 +6492,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 77.47 132.08 0)
+		(at 73.66 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6221,7 +6503,7 @@
 		(fields_autoplaced yes)
 		(uuid "48f063bb-047e-4181-8ba1-923ff4ffe577")
 		(property "Reference" "TP248"
-			(at 78.74 132.0799 0)
+			(at 74.93 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6233,7 +6515,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 78.74 133.3499 0)
+			(at 74.93 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6245,7 +6527,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 132.08 0)
+			(at 78.74 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6256,7 +6538,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 132.08 0)
+			(at 78.74 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6267,7 +6549,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 77.47 132.08 0)
+			(at 73.66 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6291,7 +6573,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 90.17 132.08 0)
+		(at 86.36 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6302,7 +6584,7 @@
 		(fields_autoplaced yes)
 		(uuid "49c3774d-f24c-4d06-923b-df7fe51c1114")
 		(property "Reference" "TP316"
-			(at 91.44 132.0799 0)
+			(at 87.63 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6314,7 +6596,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 91.44 133.3499 0)
+			(at 87.63 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6326,7 +6608,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 132.08 0)
+			(at 91.44 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6337,7 +6619,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 132.08 0)
+			(at 91.44 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6348,7 +6630,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 90.17 132.08 0)
+			(at 86.36 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6372,7 +6654,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 123.19 195.58 270)
+		(at 134.62 219.71 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6382,7 +6664,7 @@
 		(dnp no)
 		(uuid "4a1a4e88-8ac1-4b76-9508-b5c3d31f30fd")
 		(property "Reference" "TP101"
-			(at 127.7621 198.12 0)
+			(at 139.1921 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6394,7 +6676,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 126.4921 198.12 0)
+			(at 137.9221 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6406,7 +6688,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 200.66 0)
+			(at 134.62 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6417,7 +6699,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 200.66 0)
+			(at 134.62 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6427,8 +6709,8 @@
 				)
 			)
 		)
-		(property "Description" "+V"
-			(at 129.032 196.342 90)
+		(property "Description" "GND"
+			(at 140.462 220.472 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6525,6 +6807,87 @@
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
 					(reference "D0")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 88.9 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4ab4694b-1639-4ad5-a725-2e11ca3c5d21")
+		(property "Reference" "TP359"
+			(at 90.17 180.3399 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 90.17 181.6099 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 88.9 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "084570d7-3a2a-41e8-97a2-6b7377fc71e0")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP359")
 					(unit 1)
 				)
 			)
@@ -6770,7 +7133,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 100.33 135.89 0)
+		(at 57.15 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6781,7 +7144,7 @@
 		(fields_autoplaced yes)
 		(uuid "51c683dc-8ced-43db-884d-2ca3c65b0808")
 		(property "Reference" "TP333"
-			(at 101.6 134.6199 0)
+			(at 58.42 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6793,7 +7156,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 101.6 135.8899 0)
+			(at 58.42 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6805,7 +7168,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 135.89 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6816,7 +7179,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 135.89 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6827,7 +7190,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 100.33 135.89 0)
+			(at 57.15 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6931,7 +7294,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 74.93 137.16 0)
+		(at 118.11 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6942,7 +7305,7 @@
 		(fields_autoplaced yes)
 		(uuid "5246689d-10a0-484b-86ac-22111e9e5106")
 		(property "Reference" "TP297"
-			(at 76.2 135.8899 0)
+			(at 119.38 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6954,7 +7317,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 76.2 137.1599 0)
+			(at 119.38 137.1599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6966,7 +7329,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 137.16 0)
+			(at 123.19 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6977,7 +7340,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 137.16 0)
+			(at 123.19 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6988,7 +7351,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 74.93 137.16 0)
+			(at 118.11 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7252,6 +7615,87 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
+		(at 88.9 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56cb19da-ae2a-45e8-afdd-8c52dea83c70")
+		(property "Reference" "TP361"
+			(at 90.17 198.1199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 90.17 199.3899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 88.9 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6f16381-e628-4b5f-8f1e-81f20c32be96")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP361")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
 		(at 58.42 35.56 0)
 		(unit 1)
 		(body_style 1)
@@ -7332,7 +7776,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 87.63 132.08 0)
+		(at 83.82 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7343,7 +7787,7 @@
 		(fields_autoplaced yes)
 		(uuid "57b89451-9252-44f4-9c07-7e170f7fb0c9")
 		(property "Reference" "TP312"
-			(at 88.9 132.0799 0)
+			(at 85.09 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7355,7 +7799,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 88.9 133.3499 0)
+			(at 85.09 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7367,7 +7811,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 132.08 0)
+			(at 88.9 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7378,7 +7822,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 132.08 0)
+			(at 88.9 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7389,7 +7833,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 87.63 132.08 0)
+			(at 83.82 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7492,7 +7936,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 105.41 132.08 0)
+		(at 62.23 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7503,7 +7947,7 @@
 		(fields_autoplaced yes)
 		(uuid "591c5b27-b5ba-4f2d-930c-fb9b01c874c5")
 		(property "Reference" "TP340"
-			(at 106.68 132.0799 0)
+			(at 63.5 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7515,7 +7959,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 106.68 133.3499 0)
+			(at 63.5 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7527,7 +7971,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 132.08 0)
+			(at 67.31 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7538,7 +7982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 132.08 0)
+			(at 67.31 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7549,7 +7993,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 105.41 132.08 0)
+			(at 62.23 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7573,7 +8017,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 105.41 116.84 0)
+		(at 62.23 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7584,7 +8028,7 @@
 		(fields_autoplaced yes)
 		(uuid "5b0c222a-b1a6-4b12-a1cf-b772ea0d217e")
 		(property "Reference" "TP339"
-			(at 106.68 115.5699 0)
+			(at 63.5 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7596,7 +8040,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 106.68 116.8399 0)
+			(at 63.5 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7608,7 +8052,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 116.84 0)
+			(at 67.31 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7619,7 +8063,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 116.84 0)
+			(at 67.31 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7630,7 +8074,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 105.41 116.84 0)
+			(at 62.23 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7654,7 +8098,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 82.55 135.89 0)
+		(at 78.74 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7665,7 +8109,7 @@
 		(fields_autoplaced yes)
 		(uuid "5eda916e-8646-457a-8567-19edcd3dc67d")
 		(property "Reference" "TP305"
-			(at 83.82 134.6199 0)
+			(at 80.01 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7677,7 +8121,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 83.82 135.8899 0)
+			(at 80.01 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7689,7 +8133,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 135.89 0)
+			(at 83.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7700,7 +8144,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 135.89 0)
+			(at 83.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7711,7 +8155,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 82.55 135.89 0)
+			(at 78.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7895,7 +8339,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 105.41 135.89 0)
+		(at 62.23 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7906,7 +8350,7 @@
 		(fields_autoplaced yes)
 		(uuid "5f507d22-4c22-4102-ad92-9b86128a577d")
 		(property "Reference" "TP341"
-			(at 106.68 134.6199 0)
+			(at 63.5 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7918,7 +8362,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 106.68 135.8899 0)
+			(at 63.5 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7930,7 +8374,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 135.89 0)
+			(at 67.31 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7941,7 +8385,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 135.89 0)
+			(at 67.31 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7952,7 +8396,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 105.41 135.89 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8135,7 +8579,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 57.15 132.08 0)
+		(at 95.25 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8146,7 +8590,7 @@
 		(fields_autoplaced yes)
 		(uuid "60cad977-a726-47b7-9e56-8fad8e54222e")
 		(property "Reference" "TP255"
-			(at 58.42 130.8099 0)
+			(at 96.52 130.8099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8158,7 +8602,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 58.42 132.0799 0)
+			(at 96.52 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8170,7 +8614,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 132.08 0)
+			(at 100.33 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8181,7 +8625,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 132.08 0)
+			(at 100.33 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8192,7 +8636,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 57.15 132.08 0)
+			(at 95.25 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8216,88 +8660,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 90.17 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "613b6c38-dca5-4588-a24a-bd91e106f03c")
-		(property "Reference" "TP238"
-			(at 91.44 179.0699 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 91.44 180.3399 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.25 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 90.17 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1db0d367-98b1-4a08-8a40-6613947eb727")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP238")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 102.87 113.03 0)
+		(at 59.69 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8308,7 +8671,7 @@
 		(fields_autoplaced yes)
 		(uuid "616fe58b-20f4-455c-9bb2-59aecbf4fdc4")
 		(property "Reference" "TP334"
-			(at 104.14 111.7599 0)
+			(at 60.96 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8320,7 +8683,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 104.14 113.0299 0)
+			(at 60.96 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8332,7 +8695,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 113.03 0)
+			(at 64.77 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8343,7 +8706,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 113.03 0)
+			(at 64.77 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8354,7 +8717,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 102.87 113.03 0)
+			(at 59.69 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8458,7 +8821,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 67.31 114.3 0)
+		(at 105.41 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8469,7 +8832,7 @@
 		(fields_autoplaced yes)
 		(uuid "62fa6d2a-9490-4d5e-9987-0754ae812d2b")
 		(property "Reference" "TP275"
-			(at 68.58 113.0299 0)
+			(at 106.68 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8481,7 +8844,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 68.58 114.2999 0)
+			(at 106.68 114.2999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8493,7 +8856,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 114.3 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8504,7 +8867,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 114.3 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8515,7 +8878,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 67.31 114.3 0)
+			(at 105.41 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8539,7 +8902,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 62.23 132.08 0)
+		(at 100.33 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8550,7 +8913,7 @@
 		(fields_autoplaced yes)
 		(uuid "6368b834-ff09-40af-b0a8-cd3a0cbec0f6")
 		(property "Reference" "TP265"
-			(at 63.5 130.8099 0)
+			(at 101.6 130.8099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8562,7 +8925,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 63.5 132.0799 0)
+			(at 101.6 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8574,7 +8937,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 132.08 0)
+			(at 105.41 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8585,7 +8948,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 132.08 0)
+			(at 105.41 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8596,7 +8959,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 62.23 132.08 0)
+			(at 100.33 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8700,7 +9063,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 77.47 116.84 0)
+		(at 73.66 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8711,7 +9074,7 @@
 		(fields_autoplaced yes)
 		(uuid "657a2ef2-f2a0-42f1-a53e-80c12ff12974")
 		(property "Reference" "TP247"
-			(at 78.74 115.5699 0)
+			(at 74.93 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8723,7 +9086,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 78.74 116.8399 0)
+			(at 74.93 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8735,7 +9098,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 116.84 0)
+			(at 78.74 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8746,7 +9109,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 116.84 0)
+			(at 78.74 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8757,7 +9120,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 77.47 116.84 0)
+			(at 73.66 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8774,6 +9137,87 @@
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
 					(reference "TP247")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 88.9 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "65fd6ed3-17c6-4fcc-b723-98f58ee9be76")
+		(property "Reference" "TP360"
+			(at 90.17 182.8799 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 90.17 184.1499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 88.9 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5a46dda-3a34-4e14-b43c-f30c98ba1b51")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP360")
 					(unit 1)
 				)
 			)
@@ -8939,7 +9383,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 85.09 135.89 0)
+		(at 81.28 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8950,7 +9394,7 @@
 		(fields_autoplaced yes)
 		(uuid "6c3db726-7983-4828-af57-3a18c4ce6d1a")
 		(property "Reference" "TP309"
-			(at 86.36 134.6199 0)
+			(at 82.55 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8962,7 +9406,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 86.36 135.8899 0)
+			(at 82.55 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8974,7 +9418,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 135.89 0)
+			(at 86.36 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8985,7 +9429,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 135.89 0)
+			(at 86.36 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8996,7 +9440,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 85.09 135.89 0)
+			(at 81.28 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9100,7 +9544,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 82.55 132.08 0)
+		(at 78.74 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9111,7 +9555,7 @@
 		(fields_autoplaced yes)
 		(uuid "6f38631b-bc06-4d23-97f8-beb2d2e0eed8")
 		(property "Reference" "TP304"
-			(at 83.82 132.0799 0)
+			(at 80.01 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9123,7 +9567,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 83.82 133.3499 0)
+			(at 80.01 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9135,7 +9579,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 132.08 0)
+			(at 83.82 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9146,7 +9590,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 132.08 0)
+			(at 83.82 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9157,7 +9601,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 82.55 132.08 0)
+			(at 78.74 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9260,90 +9704,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 87.63 203.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "721c46cb-d866-43e4-b0d8-c3dc44de1776")
-		(property "Reference" "TP237"
-			(at 88.9 201.9299 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 88.9 203.1999 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 92.71 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 87.63 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d1cff3fc-fe72-47d1-8fbb-7f924cf3612a")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP237")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 142.24 132.08 0)
-		(mirror y)
+		(at 148.59 119.38 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9353,7 +9716,7 @@
 		(dnp no)
 		(uuid "72a4ec05-ef7f-4551-bc39-9d8eef13a27b")
 		(property "Reference" "A2"
-			(at 143.256 126.746 0)
+			(at 147.574 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9364,7 +9727,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 139.7 130.0479 0)
+			(at 151.13 121.4121 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9376,7 +9739,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 132.08 0)
+			(at 153.67 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9387,7 +9750,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 132.08 0)
+			(at 153.67 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9398,7 +9761,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 142.24 132.08 0)
+			(at 148.59 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9422,7 +9785,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 95.25 132.08 0)
+		(at 52.07 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9433,7 +9796,7 @@
 		(fields_autoplaced yes)
 		(uuid "72a97722-f0e8-41d6-8dfa-9c468cb018d1")
 		(property "Reference" "TP324"
-			(at 96.52 132.0799 0)
+			(at 53.34 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9445,7 +9808,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 96.52 133.3499 0)
+			(at 53.34 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9457,7 +9820,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 132.08 0)
+			(at 57.15 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9468,7 +9831,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 132.08 0)
+			(at 57.15 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9479,7 +9842,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 95.25 132.08 0)
+			(at 52.07 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9503,8 +9866,8 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 128.27 132.08 0)
-		(mirror y)
+		(at 130.81 119.38 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9514,7 +9877,7 @@
 		(dnp no)
 		(uuid "72cff714-6194-47d1-93b5-1a4b4392bf6f")
 		(property "Reference" "A2"
-			(at 129.286 126.746 0)
+			(at 129.794 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9525,7 +9888,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 125.73 130.0479 0)
+			(at 133.35 121.4121 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9537,7 +9900,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 132.08 0)
+			(at 135.89 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9548,7 +9911,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 132.08 0)
+			(at 135.89 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9559,7 +9922,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 128.27 132.08 0)
+			(at 130.81 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9663,7 +10026,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 67.31 116.84 0)
+		(at 105.41 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9674,7 +10037,7 @@
 		(fields_autoplaced yes)
 		(uuid "744b9170-eaa9-4c43-b71d-a9f500620e4f")
 		(property "Reference" "TP276"
-			(at 68.58 115.5699 0)
+			(at 106.68 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9686,7 +10049,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 68.58 116.8399 0)
+			(at 106.68 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9698,7 +10061,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 116.84 0)
+			(at 110.49 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9709,7 +10072,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 116.84 0)
+			(at 110.49 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9720,7 +10083,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 67.31 116.84 0)
+			(at 105.41 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9904,6 +10267,87 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
+		(at 91.44 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7a2cbaba-b1ae-4995-8c5c-3e6ce09fa4af")
+		(property "Reference" "TP366"
+			(at 92.71 182.8799 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 92.71 184.1499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 91.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "829418c7-e0de-4819-bc4b-070d2d3fb58e")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP366")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
 		(at 58.42 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -9984,7 +10428,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 107.95 132.08 0)
+		(at 64.77 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9995,7 +10439,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e45c405-e5e3-437c-95a4-72c7d73941a5")
 		(property "Reference" "TP344"
-			(at 109.22 132.0799 0)
+			(at 66.04 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10007,7 +10451,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 109.22 133.3499 0)
+			(at 66.04 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10019,7 +10463,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 132.08 0)
+			(at 69.85 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10030,7 +10474,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 132.08 0)
+			(at 69.85 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10041,7 +10485,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 107.95 132.08 0)
+			(at 64.77 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10145,7 +10589,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 67.31 132.08 0)
+		(at 105.41 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10156,7 +10600,7 @@
 		(fields_autoplaced yes)
 		(uuid "80e6c565-0035-42a4-ac22-4885d214d6c3")
 		(property "Reference" "TP277"
-			(at 68.58 130.8099 0)
+			(at 106.68 130.8099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10168,7 +10612,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 68.58 132.0799 0)
+			(at 106.68 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10180,7 +10624,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 132.08 0)
+			(at 110.49 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10191,7 +10635,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 132.08 0)
+			(at 110.49 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10202,7 +10646,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 67.31 132.08 0)
+			(at 105.41 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10306,7 +10750,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 80.01 116.84 0)
+		(at 76.2 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10317,7 +10761,7 @@
 		(fields_autoplaced yes)
 		(uuid "866778bb-93d9-42c6-8e25-5d435b61c758")
 		(property "Reference" "TP299"
-			(at 81.28 115.5699 0)
+			(at 77.47 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10329,7 +10773,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 81.28 116.8399 0)
+			(at 77.47 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10341,7 +10785,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 116.84 0)
+			(at 81.28 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10352,7 +10796,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 116.84 0)
+			(at 81.28 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10363,7 +10807,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 80.01 116.84 0)
+			(at 76.2 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10387,7 +10831,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 92.71 135.89 0)
+		(at 49.53 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10398,7 +10842,7 @@
 		(fields_autoplaced yes)
 		(uuid "89d63ecf-4740-402a-9013-d9e88018d991")
 		(property "Reference" "TP321"
-			(at 93.98 134.6199 0)
+			(at 50.8 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10410,7 +10854,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 93.98 135.8899 0)
+			(at 50.8 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10422,7 +10866,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 135.89 0)
+			(at 54.61 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10433,7 +10877,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 135.89 0)
+			(at 54.61 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10444,7 +10888,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 92.71 135.89 0)
+			(at 49.53 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10468,7 +10912,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 59.69 111.76 0)
+		(at 97.79 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10479,7 +10923,7 @@
 		(fields_autoplaced yes)
 		(uuid "8e3172fe-e2a4-4ec5-90a9-63a9d8d78ad2")
 		(property "Reference" "TP256"
-			(at 60.96 110.4899 0)
+			(at 99.06 110.4899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10491,7 +10935,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 60.96 111.7599 0)
+			(at 99.06 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10503,7 +10947,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 111.76 0)
+			(at 102.87 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10514,7 +10958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 111.76 0)
+			(at 102.87 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10525,7 +10969,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 59.69 111.76 0)
+			(at 97.79 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10630,7 +11074,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 64.77 114.3 0)
+		(at 102.87 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10641,7 +11085,7 @@
 		(fields_autoplaced yes)
 		(uuid "9221b905-da32-4074-8593-f915567ad2ff")
 		(property "Reference" "TP269"
-			(at 66.04 113.0299 0)
+			(at 104.14 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10653,7 +11097,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 66.04 114.2999 0)
+			(at 104.14 114.2999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10665,7 +11109,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 114.3 0)
+			(at 107.95 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10676,7 +11120,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 114.3 0)
+			(at 107.95 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10687,7 +11131,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 64.77 114.3 0)
+			(at 102.87 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10711,7 +11155,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 72.39 111.76 0)
+		(at 115.57 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10722,7 +11166,7 @@
 		(fields_autoplaced yes)
 		(uuid "929ac28b-0a32-4525-a9bb-9b4f41ac38e0")
 		(property "Reference" "TP286"
-			(at 73.66 110.4899 0)
+			(at 116.84 110.4899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10734,7 +11178,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 73.66 111.7599 0)
+			(at 116.84 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10746,7 +11190,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 111.76 0)
+			(at 120.65 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10757,7 +11201,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 111.76 0)
+			(at 120.65 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10768,7 +11212,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 72.39 111.76 0)
+			(at 115.57 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10951,7 +11395,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 102.87 116.84 0)
+		(at 59.69 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10962,7 +11406,7 @@
 		(fields_autoplaced yes)
 		(uuid "95d9c6f8-1b54-4bf6-9bcb-7cbe3699a78a")
 		(property "Reference" "TP335"
-			(at 104.14 115.5699 0)
+			(at 60.96 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10974,7 +11418,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 104.14 116.8399 0)
+			(at 60.96 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10986,7 +11430,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 116.84 0)
+			(at 64.77 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10997,7 +11441,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 116.84 0)
+			(at 64.77 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11008,7 +11452,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 102.87 116.84 0)
+			(at 59.69 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11192,7 +11636,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 69.85 132.08 0)
+		(at 107.95 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11203,7 +11647,7 @@
 		(fields_autoplaced yes)
 		(uuid "983222dd-0818-4b70-9d0b-e6a35c07ed90")
 		(property "Reference" "TP283"
-			(at 71.12 130.8099 0)
+			(at 109.22 130.8099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11215,7 +11659,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 71.12 132.0799 0)
+			(at 109.22 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11227,7 +11671,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 132.08 0)
+			(at 113.03 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11238,7 +11682,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 132.08 0)
+			(at 113.03 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11249,7 +11693,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 69.85 132.08 0)
+			(at 107.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11273,7 +11717,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 87.63 116.84 0)
+		(at 83.82 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11284,7 +11728,7 @@
 		(fields_autoplaced yes)
 		(uuid "99df84a7-cbae-4d4b-bad9-39d441cbf311")
 		(property "Reference" "TP311"
-			(at 88.9 115.5699 0)
+			(at 85.09 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11296,7 +11740,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 88.9 116.8399 0)
+			(at 85.09 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11308,7 +11752,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 116.84 0)
+			(at 88.9 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11319,7 +11763,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 116.84 0)
+			(at 88.9 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11330,7 +11774,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 87.63 116.84 0)
+			(at 83.82 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11347,87 +11791,6 @@
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
 					(reference "TP311")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 87.63 199.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9ba5a53e-5401-4418-85b1-8104ef5f849a")
-		(property "Reference" "TP236"
-			(at 88.9 199.3899 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 88.9 200.6599 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 92.71 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 87.63 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45570b7d-035a-4562-a91e-96d2a5323c1f")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP236")
 					(unit 1)
 				)
 			)
@@ -11515,7 +11878,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 64.77 116.84 0)
+		(at 102.87 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11526,7 +11889,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ccac4bd-d2ea-4722-bdcf-acf2873bbb30")
 		(property "Reference" "TP270"
-			(at 66.04 115.5699 0)
+			(at 104.14 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11538,7 +11901,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 66.04 116.8399 0)
+			(at 104.14 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11550,7 +11913,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 116.84 0)
+			(at 107.95 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11561,7 +11924,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 116.84 0)
+			(at 107.95 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11572,7 +11935,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 64.77 116.84 0)
+			(at 102.87 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11676,7 +12039,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 90.17 113.03 0)
+		(at 86.36 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11687,7 +12050,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e4144ab-01c9-4a0c-8540-b3d7a2610a26")
 		(property "Reference" "TP314"
-			(at 91.44 111.7599 0)
+			(at 87.63 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11699,7 +12062,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 91.44 113.0299 0)
+			(at 87.63 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11711,7 +12074,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 113.03 0)
+			(at 91.44 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11722,7 +12085,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 113.03 0)
+			(at 91.44 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11733,7 +12096,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 90.17 113.03 0)
+			(at 86.36 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11757,7 +12120,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 107.95 116.84 0)
+		(at 64.77 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11768,7 +12131,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e5a9043-d709-4209-a0ad-7b314347be7d")
 		(property "Reference" "TP343"
-			(at 109.22 115.5699 0)
+			(at 66.04 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11780,7 +12143,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 109.22 116.8399 0)
+			(at 66.04 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11792,7 +12155,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 116.84 0)
+			(at 69.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11803,7 +12166,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 116.84 0)
+			(at 69.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11814,7 +12177,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 107.95 116.84 0)
+			(at 64.77 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12076,7 +12439,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 74.93 132.08 0)
+		(at 118.11 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12087,7 +12450,7 @@
 		(fields_autoplaced yes)
 		(uuid "a41c8b0f-7604-42f9-9539-7b4b95cfffea")
 		(property "Reference" "TP295"
-			(at 76.2 130.8099 0)
+			(at 119.38 130.8099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12099,7 +12462,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 76.2 132.0799 0)
+			(at 119.38 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12111,7 +12474,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 132.08 0)
+			(at 123.19 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12122,7 +12485,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 132.08 0)
+			(at 123.19 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12133,7 +12496,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 74.93 132.08 0)
+			(at 118.11 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12157,7 +12520,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 57.15 116.84 0)
+		(at 95.25 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12168,7 +12531,7 @@
 		(fields_autoplaced yes)
 		(uuid "a470a16f-3fae-4b3d-976b-5ee95cf48494")
 		(property "Reference" "TP251"
-			(at 58.42 115.5699 0)
+			(at 96.52 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12180,7 +12543,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 58.42 116.8399 0)
+			(at 96.52 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12192,7 +12555,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 116.84 0)
+			(at 100.33 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12203,7 +12566,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 116.84 0)
+			(at 100.33 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12214,7 +12577,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 57.15 116.84 0)
+			(at 95.25 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12317,7 +12680,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 62.23 114.3 0)
+		(at 100.33 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12328,7 +12691,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6cc7f58-e1a4-4e53-989a-5a0a46c6ff4d")
 		(property "Reference" "TP263"
-			(at 63.5 113.0299 0)
+			(at 101.6 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12340,7 +12703,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 63.5 114.2999 0)
+			(at 101.6 114.2999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12352,7 +12715,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 114.3 0)
+			(at 105.41 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12363,7 +12726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 114.3 0)
+			(at 105.41 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12374,7 +12737,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 62.23 114.3 0)
+			(at 100.33 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12398,7 +12761,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 64.77 111.76 0)
+		(at 102.87 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12409,7 +12772,7 @@
 		(fields_autoplaced yes)
 		(uuid "a70a0777-9712-4a70-9309-27123c1b2658")
 		(property "Reference" "TP268"
-			(at 66.04 110.4899 0)
+			(at 104.14 110.4899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12421,7 +12784,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 66.04 111.7599 0)
+			(at 104.14 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12433,7 +12796,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 111.76 0)
+			(at 107.95 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12444,7 +12807,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 111.76 0)
+			(at 107.95 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12455,7 +12818,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 64.77 111.76 0)
+			(at 102.87 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12479,7 +12842,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 80.01 135.89 0)
+		(at 76.2 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12490,7 +12853,7 @@
 		(fields_autoplaced yes)
 		(uuid "a76285f0-950b-428f-be6b-5881933f527f")
 		(property "Reference" "TP301"
-			(at 81.28 134.6199 0)
+			(at 77.47 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12502,7 +12865,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 81.28 135.8899 0)
+			(at 77.47 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12514,7 +12877,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 135.89 0)
+			(at 81.28 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12525,7 +12888,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 135.89 0)
+			(at 81.28 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12536,7 +12899,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 80.01 135.89 0)
+			(at 76.2 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12560,7 +12923,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 59.69 137.16 0)
+		(at 97.79 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12571,7 +12934,7 @@
 		(fields_autoplaced yes)
 		(uuid "a76726a1-2ba6-49e6-a3af-24b1ccd474bc")
 		(property "Reference" "TP261"
-			(at 60.96 135.8899 0)
+			(at 99.06 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12583,7 +12946,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 60.96 137.1599 0)
+			(at 99.06 137.1599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12595,7 +12958,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 137.16 0)
+			(at 102.87 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12606,7 +12969,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 137.16 0)
+			(at 102.87 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12617,7 +12980,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 59.69 137.16 0)
+			(at 97.79 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12802,7 +13165,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 95.25 116.84 0)
+		(at 52.07 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12813,7 +13176,7 @@
 		(fields_autoplaced yes)
 		(uuid "affb5601-a260-489d-ae64-56bfb5fcb298")
 		(property "Reference" "TP323"
-			(at 96.52 115.5699 0)
+			(at 53.34 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12825,7 +13188,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 96.52 116.8399 0)
+			(at 53.34 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12837,7 +13200,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 116.84 0)
+			(at 57.15 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12848,7 +13211,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 116.84 0)
+			(at 57.15 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12859,7 +13222,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 95.25 116.84 0)
+			(at 52.07 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12876,87 +13239,6 @@
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
 					(reference "TP323")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 87.63 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b12c6d80-6443-4a52-baa5-bcfbae711586")
-		(property "Reference" "TP235"
-			(at 88.9 182.8799 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 88.9 184.1499 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 92.71 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 87.63 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6fd4f4db-b8d5-406c-b936-6d4dbbf878e3")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP235")
 					(unit 1)
 				)
 			)
@@ -13361,7 +13643,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 57.15 111.76 0)
+		(at 95.25 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13372,7 +13654,7 @@
 		(fields_autoplaced yes)
 		(uuid "b8e04b9c-c57b-487c-9565-53712f837c3a")
 		(property "Reference" "TP254"
-			(at 58.42 110.4899 0)
+			(at 96.52 110.4899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13384,7 +13666,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 58.42 111.7599 0)
+			(at 96.52 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13396,7 +13678,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 111.76 0)
+			(at 100.33 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13407,7 +13689,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 111.76 0)
+			(at 100.33 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13418,7 +13700,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 57.15 111.76 0)
+			(at 95.25 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13523,8 +13805,8 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 121.92 115.57 0)
-		(mirror x)
+		(at 137.16 135.89 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13534,7 +13816,7 @@
 		(dnp no)
 		(uuid "baac15ca-9361-47e6-a4eb-926ee18bfdc3")
 		(property "Reference" "M8_T1"
-			(at 119.634 120.904 0)
+			(at 139.446 130.556 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13545,7 +13827,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 124.46 117.6021 0)
+			(at 134.62 133.8579 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13557,7 +13839,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 115.57 0)
+			(at 132.08 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13568,7 +13850,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 115.57 0)
+			(at 132.08 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13579,7 +13861,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 121.92 115.57 0)
+			(at 137.16 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13603,7 +13885,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 107.95 135.89 0)
+		(at 64.77 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13614,7 +13896,7 @@
 		(fields_autoplaced yes)
 		(uuid "bab5e6a5-9773-46d0-95d5-995e86e9504d")
 		(property "Reference" "TP345"
-			(at 109.22 134.6199 0)
+			(at 66.04 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13626,7 +13908,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 109.22 135.8899 0)
+			(at 66.04 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13638,7 +13920,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 135.89 0)
+			(at 69.85 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13649,7 +13931,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 135.89 0)
+			(at 69.85 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13660,7 +13942,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 107.95 135.89 0)
+			(at 64.77 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13684,7 +13966,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 102.87 135.89 0)
+		(at 59.69 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13695,7 +13977,7 @@
 		(fields_autoplaced yes)
 		(uuid "bad65fb4-5815-4cd1-bd13-337311ff9291")
 		(property "Reference" "TP337"
-			(at 104.14 134.6199 0)
+			(at 60.96 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13707,7 +13989,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 104.14 135.8899 0)
+			(at 60.96 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13719,7 +14001,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 135.89 0)
+			(at 64.77 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13730,7 +14012,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 135.89 0)
+			(at 64.77 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13741,7 +14023,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 102.87 135.89 0)
+			(at 59.69 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13765,7 +14047,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 67.31 134.62 0)
+		(at 105.41 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13776,7 +14058,7 @@
 		(fields_autoplaced yes)
 		(uuid "bb16c206-4b38-4c4c-af85-580876bb91a7")
 		(property "Reference" "TP278"
-			(at 68.58 133.3499 0)
+			(at 106.68 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13788,7 +14070,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 68.58 134.6199 0)
+			(at 106.68 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13800,7 +14082,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 134.62 0)
+			(at 110.49 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13811,7 +14093,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 134.62 0)
+			(at 110.49 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13822,7 +14104,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 67.31 134.62 0)
+			(at 105.41 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13926,7 +14208,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 69.85 137.16 0)
+		(at 107.95 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13937,7 +14219,7 @@
 		(fields_autoplaced yes)
 		(uuid "bec25af6-7ab4-4b3d-8e3e-2f8bf6724560")
 		(property "Reference" "TP285"
-			(at 71.12 135.8899 0)
+			(at 109.22 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13949,7 +14231,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 71.12 137.1599 0)
+			(at 109.22 137.1599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13961,7 +14243,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 137.16 0)
+			(at 113.03 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13972,7 +14254,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 137.16 0)
+			(at 113.03 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13983,7 +14265,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 69.85 137.16 0)
+			(at 107.95 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14007,7 +14289,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 80.01 113.03 0)
+		(at 76.2 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14018,7 +14300,7 @@
 		(fields_autoplaced yes)
 		(uuid "bec97770-b607-4441-9439-423dbfb878db")
 		(property "Reference" "TP298"
-			(at 81.28 111.7599 0)
+			(at 77.47 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14030,7 +14312,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 81.28 113.0299 0)
+			(at 77.47 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14042,7 +14324,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 113.03 0)
+			(at 81.28 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14053,7 +14335,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 113.03 0)
+			(at 81.28 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14064,7 +14346,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 80.01 113.03 0)
+			(at 76.2 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14167,6 +14449,87 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
+		(at 91.44 201.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf6a1a1d-c3f7-499f-a50f-99e9ffd5c897")
+		(property "Reference" "TP368"
+			(at 92.71 200.6599 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 92.71 201.9299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 91.44 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f8d5de3-9e7e-4de3-8fd2-d852a3f61cf9")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP368")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
 		(at 57.15 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -14240,6 +14603,87 @@
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
 					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 91.44 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c17feba5-13b7-4ca6-9155-a4b1dad6190e")
+		(property "Reference" "TP367"
+			(at 92.71 198.1199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 92.71 199.3899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 91.44 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b7592e36-d1a0-4ca9-9c45-1db087a6f2c7")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP367")
 					(unit 1)
 				)
 			)
@@ -14327,7 +14771,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 72.39 116.84 0)
+		(at 115.57 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14338,7 +14782,7 @@
 		(fields_autoplaced yes)
 		(uuid "c2ec4ea6-9dcf-46d3-962a-4a54032c87ca")
 		(property "Reference" "TP288"
-			(at 73.66 115.5699 0)
+			(at 116.84 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14350,7 +14794,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 73.66 116.8399 0)
+			(at 116.84 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14362,7 +14806,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 116.84 0)
+			(at 120.65 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14373,7 +14817,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 116.84 0)
+			(at 120.65 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14384,7 +14828,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 72.39 116.84 0)
+			(at 115.57 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14408,7 +14852,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 100.33 116.84 0)
+		(at 57.15 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14419,7 +14863,7 @@
 		(fields_autoplaced yes)
 		(uuid "c32192c6-3ca8-43c3-bc41-d057140cbb91")
 		(property "Reference" "TP331"
-			(at 101.6 115.5699 0)
+			(at 58.42 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14431,7 +14875,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 101.6 116.8399 0)
+			(at 58.42 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14443,7 +14887,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 116.84 0)
+			(at 62.23 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14454,7 +14898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 116.84 0)
+			(at 62.23 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14465,7 +14909,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 100.33 116.84 0)
+			(at 57.15 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14570,7 +15014,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 64.77 137.16 0)
+		(at 102.87 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14581,7 +15025,7 @@
 		(fields_autoplaced yes)
 		(uuid "c49cce5a-b59e-4822-9d95-358c7a6b8c8b")
 		(property "Reference" "TP273"
-			(at 66.04 135.8899 0)
+			(at 104.14 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14593,7 +15037,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 66.04 137.1599 0)
+			(at 104.14 137.1599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14605,7 +15049,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 137.16 0)
+			(at 107.95 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14616,7 +15060,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 137.16 0)
+			(at 107.95 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14627,7 +15071,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 64.77 137.16 0)
+			(at 102.87 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14812,7 +15256,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 97.79 116.84 0)
+		(at 54.61 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14823,7 +15267,7 @@
 		(fields_autoplaced yes)
 		(uuid "c5192e81-7a7b-4730-a688-0bfc6126d86e")
 		(property "Reference" "TP327"
-			(at 99.06 115.5699 0)
+			(at 55.88 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14835,7 +15279,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 99.06 116.8399 0)
+			(at 55.88 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14847,7 +15291,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 116.84 0)
+			(at 59.69 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14858,7 +15302,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 116.84 0)
+			(at 59.69 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14869,7 +15313,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 97.79 116.84 0)
+			(at 54.61 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14973,7 +15417,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 59.69 116.84 0)
+		(at 97.79 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14984,7 +15428,7 @@
 		(fields_autoplaced yes)
 		(uuid "c724f97a-a7d6-46ba-82c5-633bff837ad3")
 		(property "Reference" "TP258"
-			(at 60.96 115.5699 0)
+			(at 99.06 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14996,7 +15440,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 60.96 116.8399 0)
+			(at 99.06 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15008,7 +15452,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 116.84 0)
+			(at 102.87 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15019,7 +15463,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 116.84 0)
+			(at 102.87 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15030,7 +15474,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 59.69 116.84 0)
+			(at 97.79 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15134,7 +15578,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 64.77 132.08 0)
+		(at 102.87 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15145,7 +15589,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7bfccd7-cde5-4fd6-b963-e259b11505a7")
 		(property "Reference" "TP271"
-			(at 66.04 130.8099 0)
+			(at 104.14 130.8099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15157,7 +15601,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 66.04 132.0799 0)
+			(at 104.14 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15169,7 +15613,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 132.08 0)
+			(at 107.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15180,7 +15624,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 132.08 0)
+			(at 107.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15191,7 +15635,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 64.77 132.08 0)
+			(at 102.87 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15375,7 +15819,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 100.33 113.03 0)
+		(at 57.15 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15386,7 +15830,7 @@
 		(fields_autoplaced yes)
 		(uuid "ca8639a8-5602-4d86-8396-1a8ea4803c43")
 		(property "Reference" "TP330"
-			(at 101.6 111.7599 0)
+			(at 58.42 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15398,7 +15842,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 101.6 113.0299 0)
+			(at 58.42 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15410,7 +15854,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 113.03 0)
+			(at 62.23 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15421,7 +15865,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 113.03 0)
+			(at 62.23 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15432,7 +15876,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 100.33 113.03 0)
+			(at 57.15 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15456,7 +15900,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 92.71 132.08 0)
+		(at 49.53 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15467,7 +15911,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb359f81-abc7-439b-932e-0e566cd9f49e")
 		(property "Reference" "TP320"
-			(at 93.98 132.0799 0)
+			(at 50.8 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15479,7 +15923,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 93.98 133.3499 0)
+			(at 50.8 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15491,7 +15935,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 132.08 0)
+			(at 54.61 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15502,7 +15946,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 132.08 0)
+			(at 54.61 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15513,7 +15957,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 92.71 132.08 0)
+			(at 49.53 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15616,7 +16060,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 97.79 113.03 0)
+		(at 54.61 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15627,7 +16071,7 @@
 		(fields_autoplaced yes)
 		(uuid "cbf3b237-77e3-4bd1-ad5d-a3447256151d")
 		(property "Reference" "TP326"
-			(at 99.06 111.7599 0)
+			(at 55.88 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15639,7 +16083,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 99.06 113.0299 0)
+			(at 55.88 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15651,7 +16095,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 113.03 0)
+			(at 59.69 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15662,7 +16106,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 113.03 0)
+			(at 59.69 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15673,7 +16117,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 97.79 113.03 0)
+			(at 54.61 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15697,7 +16141,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 72.39 137.16 0)
+		(at 115.57 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15708,7 +16152,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc7a0ab5-f98f-45b0-b649-108b15b2f065")
 		(property "Reference" "TP291"
-			(at 73.66 135.8899 0)
+			(at 116.84 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15720,7 +16164,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 73.66 137.1599 0)
+			(at 116.84 137.1599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15732,7 +16176,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 137.16 0)
+			(at 120.65 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15743,7 +16187,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 137.16 0)
+			(at 120.65 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15754,7 +16198,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 72.39 137.16 0)
+			(at 115.57 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15778,7 +16222,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 87.63 135.89 0)
+		(at 83.82 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15789,7 +16233,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc7bfd5a-44b6-44e7-a8bb-9c88b4d9b041")
 		(property "Reference" "TP313"
-			(at 88.9 134.6199 0)
+			(at 85.09 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15801,7 +16245,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 88.9 135.8899 0)
+			(at 85.09 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15813,7 +16257,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 135.89 0)
+			(at 88.9 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15824,7 +16268,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 135.89 0)
+			(at 88.9 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15835,7 +16279,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 87.63 135.89 0)
+			(at 83.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15859,7 +16303,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 72.39 134.62 0)
+		(at 115.57 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15870,7 +16314,7 @@
 		(fields_autoplaced yes)
 		(uuid "cea05a59-95cb-4763-b2b0-7e8e03b95dbe")
 		(property "Reference" "TP290"
-			(at 73.66 133.3499 0)
+			(at 116.84 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15882,7 +16326,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 73.66 134.6199 0)
+			(at 116.84 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15894,7 +16338,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 134.62 0)
+			(at 120.65 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15905,7 +16349,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 134.62 0)
+			(at 120.65 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15916,7 +16360,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 72.39 134.62 0)
+			(at 115.57 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15940,7 +16384,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 95.25 135.89 0)
+		(at 52.07 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15951,7 +16395,7 @@
 		(fields_autoplaced yes)
 		(uuid "ceb466e4-73d9-40e2-b96f-dd4e4b74e97d")
 		(property "Reference" "TP325"
-			(at 96.52 134.6199 0)
+			(at 53.34 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15963,7 +16407,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 96.52 135.8899 0)
+			(at 53.34 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15975,7 +16419,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 135.89 0)
+			(at 57.15 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15986,7 +16430,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 135.89 0)
+			(at 57.15 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15997,7 +16441,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 95.25 135.89 0)
+			(at 52.07 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16093,87 +16537,6 @@
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
 					(reference "GND-AUX4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 92.71 199.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cf5f281a-807c-445d-b522-b0231b33e091")
-		(property "Reference" "TP244"
-			(at 93.98 199.3899 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 93.98 200.6599 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.79 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 92.71 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef0f5d7c-874a-40d4-9fe5-6eba1641938f")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP244")
 					(unit 1)
 				)
 			)
@@ -16419,7 +16782,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 90.17 135.89 0)
+		(at 86.36 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16430,7 +16793,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0e5022e-513d-40d0-b4a2-88248dc10d17")
 		(property "Reference" "TP317"
-			(at 91.44 134.6199 0)
+			(at 87.63 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16442,7 +16805,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 91.44 135.8899 0)
+			(at 87.63 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16454,7 +16817,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 135.89 0)
+			(at 91.44 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16465,7 +16828,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 135.89 0)
+			(at 91.44 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16476,7 +16839,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 90.17 135.89 0)
+			(at 86.36 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16581,7 +16944,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 95.25 113.03 0)
+		(at 52.07 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16592,7 +16955,7 @@
 		(fields_autoplaced yes)
 		(uuid "d6107384-cfb8-4683-8de4-3b3562abd4c2")
 		(property "Reference" "TP322"
-			(at 96.52 111.7599 0)
+			(at 53.34 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16604,7 +16967,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 96.52 113.0299 0)
+			(at 53.34 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16616,7 +16979,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 113.03 0)
+			(at 57.15 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16627,7 +16990,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 113.03 0)
+			(at 57.15 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16638,7 +17001,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 95.25 113.03 0)
+			(at 52.07 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16662,7 +17025,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 57.15 137.16 0)
+		(at 95.25 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16673,7 +17036,7 @@
 		(fields_autoplaced yes)
 		(uuid "d65b4192-fa17-4c94-8bb6-0ae69975dc1f")
 		(property "Reference" "TP253"
-			(at 58.42 135.8899 0)
+			(at 96.52 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16685,7 +17048,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 58.42 137.1599 0)
+			(at 96.52 137.1599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16697,7 +17060,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 137.16 0)
+			(at 100.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16708,7 +17071,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 137.16 0)
+			(at 100.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16719,7 +17082,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 57.15 137.16 0)
+			(at 95.25 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16743,7 +17106,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 69.85 111.76 0)
+		(at 107.95 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16754,7 +17117,7 @@
 		(fields_autoplaced yes)
 		(uuid "d7547577-dbb3-4803-8abd-305aecaf6735")
 		(property "Reference" "TP280"
-			(at 71.12 110.4899 0)
+			(at 109.22 110.4899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16766,7 +17129,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 71.12 111.7599 0)
+			(at 109.22 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16778,7 +17141,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 111.76 0)
+			(at 113.03 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16789,7 +17152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 111.76 0)
+			(at 113.03 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16800,7 +17163,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 69.85 111.76 0)
+			(at 107.95 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16817,85 +17180,6 @@
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
 					(reference "TP280")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+48V")
-		(at 146.05 195.58 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d8484637-d2b5-484c-b5e3-dd0a23ede669")
-		(property "Reference" "#PWR011"
-			(at 142.24 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+48V"
-			(at 149.86 195.5799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 146.05 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 146.05 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+48V\""
-			(at 146.05 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "74afa0d0-a603-4ad9-b806-cc52f39468ef")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -17144,7 +17428,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 85.09 116.84 0)
+		(at 81.28 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17155,7 +17439,7 @@
 		(fields_autoplaced yes)
 		(uuid "ddd413bb-089a-4eac-8ecd-2f74bb830912")
 		(property "Reference" "TP307"
-			(at 86.36 115.5699 0)
+			(at 82.55 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17167,7 +17451,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 86.36 116.8399 0)
+			(at 82.55 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17179,7 +17463,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 116.84 0)
+			(at 86.36 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17190,7 +17474,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 116.84 0)
+			(at 86.36 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17201,7 +17485,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 85.09 116.84 0)
+			(at 81.28 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17305,7 +17589,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 77.47 135.89 0)
+		(at 73.66 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17316,7 +17600,7 @@
 		(fields_autoplaced yes)
 		(uuid "df1c5fee-7be0-4962-a2c8-b4aa56afe7f8")
 		(property "Reference" "TP249"
-			(at 78.74 134.6199 0)
+			(at 74.93 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17328,7 +17612,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 78.74 135.8899 0)
+			(at 74.93 135.8899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17340,7 +17624,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 135.89 0)
+			(at 78.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17351,7 +17635,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 135.89 0)
+			(at 78.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17362,7 +17646,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 77.47 135.89 0)
+			(at 73.66 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17379,6 +17663,87 @@
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
 					(reference "TP249")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 88.9 204.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dfaae890-97c8-4e1c-b831-8796b65251d3")
+		(property "Reference" "TP363"
+			(at 90.17 203.1999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 90.17 204.4699 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 88.9 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95fd39f6-135c-4231-9e05-a5fba6ed45d1")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP363")
 					(unit 1)
 				)
 			)
@@ -17465,7 +17830,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 69.85 114.3 0)
+		(at 107.95 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17476,7 +17841,7 @@
 		(fields_autoplaced yes)
 		(uuid "e13dec35-8b78-453e-aabb-0babbed968fe")
 		(property "Reference" "TP281"
-			(at 71.12 113.0299 0)
+			(at 109.22 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17488,7 +17853,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 71.12 114.2999 0)
+			(at 109.22 114.2999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17500,7 +17865,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 114.3 0)
+			(at 113.03 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17511,7 +17876,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 114.3 0)
+			(at 113.03 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17522,7 +17887,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 69.85 114.3 0)
+			(at 107.95 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17788,6 +18153,87 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
+		(at 91.44 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3223d12-00b0-4cd8-9b30-680fe260de04")
+		(property "Reference" "TP364"
+			(at 92.71 177.7999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 92.71 179.0699 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 91.44 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b37250f-5f50-479a-a84e-3df1296190d3")
+		)
+		(instances
+			(project "agrobot_master_wiring_diagram"
+				(path "/259274c5-26c2-4844-882b-21faa13370f0"
+					(reference "TP364")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
 		(at 107.95 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -18028,7 +18474,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 102.87 132.08 0)
+		(at 59.69 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18039,7 +18485,7 @@
 		(fields_autoplaced yes)
 		(uuid "e670d0ed-ed59-40d8-baa1-e4bbb6211082")
 		(property "Reference" "TP336"
-			(at 104.14 132.0799 0)
+			(at 60.96 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18051,7 +18497,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 104.14 133.3499 0)
+			(at 60.96 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18063,7 +18509,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 132.08 0)
+			(at 64.77 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18074,7 +18520,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 132.08 0)
+			(at 64.77 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18085,7 +18531,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 102.87 132.08 0)
+			(at 59.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18189,7 +18635,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 59.69 134.62 0)
+		(at 97.79 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18200,7 +18646,7 @@
 		(fields_autoplaced yes)
 		(uuid "e6b15065-5acf-4fec-a567-ecd98fbcbfda")
 		(property "Reference" "TP260"
-			(at 60.96 133.3499 0)
+			(at 99.06 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18212,7 +18658,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 60.96 134.6199 0)
+			(at 99.06 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18224,7 +18670,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 134.62 0)
+			(at 102.87 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18235,7 +18681,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 134.62 0)
+			(at 102.87 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18246,7 +18692,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 59.69 134.62 0)
+			(at 97.79 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18270,7 +18716,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 90.17 116.84 0)
+		(at 86.36 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18281,7 +18727,7 @@
 		(fields_autoplaced yes)
 		(uuid "e752c514-be4f-4530-a8ef-93bbae319fd3")
 		(property "Reference" "TP315"
-			(at 91.44 115.5699 0)
+			(at 87.63 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18293,7 +18739,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 91.44 116.8399 0)
+			(at 87.63 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18305,7 +18751,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 116.84 0)
+			(at 91.44 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18316,7 +18762,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 116.84 0)
+			(at 91.44 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18327,7 +18773,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 90.17 116.84 0)
+			(at 86.36 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18432,88 +18878,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 92.71 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e7f9e1b6-b242-4305-9b0f-333bd6044e01")
-		(property "Reference" "TP243"
-			(at 93.98 182.8799 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 93.98 184.1499 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.79 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 92.71 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "76f5cafc-4098-41b0-b478-42f5482b1d47")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP243")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 85.09 113.03 0)
+		(at 81.28 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18524,7 +18889,7 @@
 		(fields_autoplaced yes)
 		(uuid "e8899be4-017e-478f-b95d-070d7928f29f")
 		(property "Reference" "TP306"
-			(at 86.36 111.7599 0)
+			(at 82.55 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18536,7 +18901,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 86.36 113.0299 0)
+			(at 82.55 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18548,7 +18913,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 113.03 0)
+			(at 86.36 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18559,7 +18924,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 113.03 0)
+			(at 86.36 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18570,7 +18935,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 85.09 113.03 0)
+			(at 81.28 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18594,7 +18959,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 92.71 116.84 0)
+		(at 49.53 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18605,7 +18970,7 @@
 		(fields_autoplaced yes)
 		(uuid "e8ff14ff-a367-4e70-ac8a-d2fe6916f3d1")
 		(property "Reference" "TP319"
-			(at 93.98 115.5699 0)
+			(at 50.8 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18617,7 +18982,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 93.98 116.8399 0)
+			(at 50.8 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18629,7 +18994,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 116.84 0)
+			(at 54.61 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18640,7 +19005,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 116.84 0)
+			(at 54.61 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18651,7 +19016,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 92.71 116.84 0)
+			(at 49.53 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18754,8 +19119,8 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 135.89 115.57 0)
-		(mirror x)
+		(at 154.94 135.89 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18765,7 +19130,7 @@
 		(dnp no)
 		(uuid "eb3a29e6-ed78-444e-8792-e0fe312245ed")
 		(property "Reference" "M8_T1"
-			(at 133.604 120.904 0)
+			(at 157.226 130.556 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18776,7 +19141,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 138.43 117.6021 0)
+			(at 152.4 133.8579 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18788,7 +19153,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 115.57 0)
+			(at 149.86 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18799,7 +19164,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 115.57 0)
+			(at 149.86 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18810,7 +19175,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 135.89 115.57 0)
+			(at 154.94 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18834,7 +19199,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 74.93 116.84 0)
+		(at 118.11 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18845,7 +19210,7 @@
 		(fields_autoplaced yes)
 		(uuid "ec22feb9-217d-4c1d-97c5-8b1ac824f57c")
 		(property "Reference" "TP294"
-			(at 76.2 115.5699 0)
+			(at 119.38 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18857,7 +19222,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 76.2 116.8399 0)
+			(at 119.38 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18869,7 +19234,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 116.84 0)
+			(at 123.19 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18880,7 +19245,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 116.84 0)
+			(at 123.19 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18891,7 +19256,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 74.93 116.84 0)
+			(at 118.11 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18915,7 +19280,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 87.63 113.03 0)
+		(at 83.82 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18926,7 +19291,7 @@
 		(fields_autoplaced yes)
 		(uuid "ec50f065-48bf-4c4f-878e-6ba5e6d6c3cc")
 		(property "Reference" "TP310"
-			(at 88.9 111.7599 0)
+			(at 85.09 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18938,7 +19303,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 88.9 113.0299 0)
+			(at 85.09 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18950,7 +19315,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 113.03 0)
+			(at 88.9 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18961,7 +19326,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 113.03 0)
+			(at 88.9 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18972,7 +19337,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 87.63 113.03 0)
+			(at 83.82 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18996,7 +19361,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 69.85 134.62 0)
+		(at 107.95 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19007,7 +19372,7 @@
 		(fields_autoplaced yes)
 		(uuid "ee3937e4-db16-403d-8c99-7c7acc079c29")
 		(property "Reference" "TP284"
-			(at 71.12 133.3499 0)
+			(at 109.22 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19019,7 +19384,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 71.12 134.6199 0)
+			(at 109.22 134.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19031,7 +19396,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 134.62 0)
+			(at 113.03 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19042,7 +19407,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 134.62 0)
+			(at 113.03 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19053,7 +19418,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 69.85 134.62 0)
+			(at 107.95 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19157,7 +19522,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 62.23 111.76 0)
+		(at 100.33 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19168,7 +19533,7 @@
 		(fields_autoplaced yes)
 		(uuid "f03a4b1c-67bc-42c3-9b34-a0594072941e")
 		(property "Reference" "TP262"
-			(at 63.5 110.4899 0)
+			(at 101.6 110.4899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19180,7 +19545,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 63.5 111.7599 0)
+			(at 101.6 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19192,7 +19557,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 111.76 0)
+			(at 105.41 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19203,7 +19568,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 111.76 0)
+			(at 105.41 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19214,7 +19579,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 62.23 111.76 0)
+			(at 100.33 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19238,7 +19603,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 92.71 180.34 0)
+		(at 88.9 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19247,9 +19612,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f13aafb8-d25c-47e4-95ab-0a5233d1948d")
-		(property "Reference" "TP242"
-			(at 93.98 179.0699 0)
+		(uuid "f0d2eccd-0062-412a-bcb2-c13af0682f87")
+		(property "Reference" "TP358"
+			(at 90.17 177.7999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19261,7 +19626,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 93.98 180.3399 0)
+			(at 90.17 179.0699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19273,7 +19638,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 180.34 0)
+			(at 93.98 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19284,7 +19649,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 180.34 0)
+			(at 93.98 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19295,7 +19660,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 92.71 180.34 0)
+			(at 88.9 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19306,12 +19671,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7b270118-beb7-44b5-927c-a9e5984bdecc")
+			(uuid "2637bf3f-eefd-4011-9f77-0c2f935e8e30")
 		)
 		(instances
 			(project "agrobot_master_wiring_diagram"
 				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP242")
+					(reference "TP358")
 					(unit 1)
 				)
 			)
@@ -19319,88 +19684,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 92.71 203.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f22f53a9-7e98-44e9-ba27-ceca5c9e845c")
-		(property "Reference" "TP245"
-			(at 93.98 201.9299 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 93.98 203.1999 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.79 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 92.71 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3ddd1f1b-c32c-4e68-81df-5bf298459cce")
-		)
-		(instances
-			(project "agrobot_master_wiring_diagram"
-				(path "/259274c5-26c2-4844-882b-21faa13370f0"
-					(reference "TP245")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 82.55 116.84 0)
+		(at 78.74 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19411,7 +19695,7 @@
 		(fields_autoplaced yes)
 		(uuid "f284a6be-b404-42e5-809f-a9407e77dfe0")
 		(property "Reference" "TP303"
-			(at 83.82 115.5699 0)
+			(at 80.01 115.5699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19423,7 +19707,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 83.82 116.8399 0)
+			(at 80.01 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19435,7 +19719,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 116.84 0)
+			(at 83.82 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19446,7 +19730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 116.84 0)
+			(at 83.82 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19457,7 +19741,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 82.55 116.84 0)
+			(at 78.74 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19481,7 +19765,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 97.79 132.08 0)
+		(at 54.61 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19492,7 +19776,7 @@
 		(fields_autoplaced yes)
 		(uuid "f2968b39-cbde-4405-8a14-cb35778efc21")
 		(property "Reference" "TP328"
-			(at 99.06 132.0799 0)
+			(at 55.88 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19504,7 +19788,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 99.06 133.3499 0)
+			(at 55.88 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19516,7 +19800,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 132.08 0)
+			(at 59.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19527,7 +19811,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 132.08 0)
+			(at 59.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19538,7 +19822,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 97.79 132.08 0)
+			(at 54.61 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19642,7 +19926,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 92.71 113.03 0)
+		(at 49.53 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19653,7 +19937,7 @@
 		(fields_autoplaced yes)
 		(uuid "f2e5bb1a-c05e-4837-8b76-8879034a4e53")
 		(property "Reference" "TP318"
-			(at 93.98 111.7599 0)
+			(at 50.8 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19665,7 +19949,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 93.98 113.0299 0)
+			(at 50.8 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19677,7 +19961,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 113.03 0)
+			(at 54.61 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19688,7 +19972,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 113.03 0)
+			(at 54.61 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19699,7 +19983,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 92.71 113.03 0)
+			(at 49.53 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19882,7 +20166,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 107.95 113.03 0)
+		(at 64.77 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19893,7 +20177,7 @@
 		(fields_autoplaced yes)
 		(uuid "f6279c09-f9ac-48cf-814e-f1ffca320496")
 		(property "Reference" "TP342"
-			(at 109.22 111.7599 0)
+			(at 66.04 111.7599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19905,7 +20189,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 109.22 113.0299 0)
+			(at 66.04 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19917,7 +20201,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 113.03 0)
+			(at 69.85 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19928,7 +20212,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 113.03 0)
+			(at 69.85 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19939,7 +20223,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 107.95 113.03 0)
+			(at 64.77 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19963,7 +20247,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 85.09 132.08 0)
+		(at 81.28 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19974,7 +20258,7 @@
 		(fields_autoplaced yes)
 		(uuid "f8bc6db6-7c72-42f0-b7ed-e32102d52aea")
 		(property "Reference" "TP308"
-			(at 86.36 132.0799 0)
+			(at 82.55 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19986,7 +20270,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 86.36 133.3499 0)
+			(at 82.55 133.3499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19998,7 +20282,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 132.08 0)
+			(at 86.36 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20009,7 +20293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 132.08 0)
+			(at 86.36 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20020,7 +20304,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 85.09 132.08 0)
+			(at 81.28 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20044,7 +20328,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 72.39 132.08 0)
+		(at 115.57 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20055,7 +20339,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd00884e-f4d4-4fe3-9ccd-79be72f14dbe")
 		(property "Reference" "TP289"
-			(at 73.66 130.8099 0)
+			(at 116.84 130.8099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20067,7 +20351,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 73.66 132.0799 0)
+			(at 116.84 132.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20079,7 +20363,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 132.08 0)
+			(at 120.65 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20090,7 +20374,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 132.08 0)
+			(at 120.65 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20101,7 +20385,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 72.39 132.08 0)
+			(at 115.57 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
