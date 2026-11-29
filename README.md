@@ -1,10 +1,10 @@
-# AgroBot Electrical System
+# Agrorobot Electrical System
 
-Reverse-engineering notes for the AgroBot's electrical system: the tomato-picking arm, its power tower, safety chain and CAN motor network.
+Reverse-engineering notes for the Agrorobot's electrical system: the tomato-picking arm, its power tower, safety chain and CAN motor network.
 
 > **Status:** the robot is not currently working. This document combines a recorded walkthrough by last year's electrical lead with this year's field notes from tracing the hardware. Anything marked **unconfirmed** or **?** has not been checked on the robot yet. Verify before you power up.
 
-![AgroBot block schematic](agrobot-schematic.png)
+![Agrorobot block schematic](agrobot-schematic.png)
 
 *Block-level schematic. Colors: brown = 110 VAC, red = 48 V motive, blue = 24 V logic, purple = CAN, green = Ethernet/USB, dotted green = Wi-Fi, amber dashed = safety signal, gray dashed = present but unused.*
 
@@ -24,7 +24,7 @@ Reverse-engineering notes for the AgroBot's electrical system: the tomato-pickin
 
 ## At a glance
 
-The AgroBot is electrically simple but physically large: one pattern repeated seven times and woven through the arm. Almost every cable carries the same conductors:
+The Agrorobot is electrically simple but physically large: one pattern repeated seven times and woven through the arm. Almost every cable carries the same conductors:
 
 | Rail | Purpose |
 |---|---|
